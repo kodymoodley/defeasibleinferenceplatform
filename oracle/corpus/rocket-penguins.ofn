@@ -1,0 +1,15 @@
+Prefix(:=<http://example.org/dip/rocket-penguins#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/rocket-penguins>
+Declaration(Class(:Bird)) Declaration(Class(:Penguin)) Declaration(Class(:RocketPenguin)) Declaration(Class(:Flies)) Declaration(Class(:HasWings)) Declaration(Class(:Swims))
+SubClassOf(:Penguin :Bird)
+SubClassOf(:RocketPenguin :Penguin)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :HasWings)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Penguin ObjectComplementOf(:Flies))
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Penguin :Swims)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :RocketPenguin :Flies)
+)

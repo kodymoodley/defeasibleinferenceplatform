@@ -17,3 +17,5 @@ pom.xml.versionsBackup
 *.owl
 update.properties
 HermiT.jar
+# Oracle harness build output
+oracle/build/

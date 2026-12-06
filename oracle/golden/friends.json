@@ -1,0 +1,134 @@
+{
+  "ontology" : "friends",
+  "reasoner" : "HermiT 1.3.8.413",
+  "dummyAxiomsAdded" : [ ],
+  "tboxConsistent" : true,
+  "ranking" : {
+    "ranks" : [ [ "~ SubClassOf(<http://example.org/dip/friends#Person> ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))", "~ SubClassOf(<http://example.org/dip/friends#Person> ObjectComplementOf(<http://example.org/dip/friends#Happy>))" ] ],
+    "infinite" : [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ],
+    "uninstantiableClasses" : [ ]
+  },
+  "preferentiallyConsistent" : true,
+  "queries" : [ {
+    "class" : "<http://example.org/dip/friends#Happy>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#alice>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ],
+          "instances" : [ ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#alice>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ],
+          "instances" : [ ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "multiple",
+          "multipleExtensions" : [ [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#alice>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ ] ],
+          "definiteInstances" : [ ],
+          "plausibleInstances" : [ "<http://example.org/dip/friends#bob>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "multiple",
+          "multipleExtensions" : [ [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#alice>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ ] ],
+          "definiteInstances" : [ ],
+          "plausibleInstances" : [ "<http://example.org/dip/friends#bob>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/friends#Person>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#alice>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ],
+          "instances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#alice>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ],
+          "instances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "multiple",
+          "multipleExtensions" : [ [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#alice>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ ] ],
+          "definiteInstances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ],
+          "plausibleInstances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "multiple",
+          "multipleExtensions" : [ [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#alice>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#alice>)", "ClassAssertion(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#bob>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Happy>) ObjectComplementOf(<http://example.org/dip/friends#Person>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/friends#Person>) ObjectAllValuesFrom(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#Happy>))) <http://example.org/dip/friends#bob>)", "ObjectPropertyAssertion(<http://example.org/dip/friends#friend> <http://example.org/dip/friends#alice> <http://example.org/dip/friends#bob>)" ], [ ] ],
+          "definiteInstances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ],
+          "plausibleInstances" : [ "<http://example.org/dip/friends#alice>", "<http://example.org/dip/friends#bob>" ]
+        }
+      }
+    }
+  } ],
+  "entailments" : [ {
+    "axiom" : "SubClassOf(<http://example.org/dip/friends#Happy> <http://example.org/dip/friends#Person>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/friends#Person> <http://example.org/dip/friends#Happy>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  } ]
+}

@@ -1,0 +1,15 @@
+Prefix(:=<http://example.org/dip/disjoint-equivalent#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/disjoint-equivalent>
+Declaration(Class(:Mammal)) Declaration(Class(:EggLayer)) Declaration(Class(:Platypus)) Declaration(Class(:HasFur))
+Declaration(Class(:Parent)) Declaration(Class(:Person)) Declaration(ObjectProperty(:hasChild))
+SubClassOf(:Platypus :Mammal)
+SubClassOf(:Platypus :EggLayer)
+DisjointClasses(Annotation(dip:defeasible "true"^^xsd:boolean) :Mammal :EggLayer)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Mammal :HasFur)
+SubClassOf(:Parent :Person)
+EquivalentClasses(Annotation(dip:defeasible "true"^^xsd:boolean) :Parent ObjectSomeValuesFrom(:hasChild :Person))
+)

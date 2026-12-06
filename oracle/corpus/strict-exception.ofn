@@ -1,0 +1,12 @@
+Prefix(:=<http://example.org/dip/strict-exception#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/strict-exception>
+Declaration(Class(:Bird)) Declaration(Class(:Penguin)) Declaration(Class(:Flies)) Declaration(Class(:HasFeathers))
+SubClassOf(:Penguin :Bird)
+SubClassOf(:Penguin ObjectComplementOf(:Flies))
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :HasFeathers)
+)

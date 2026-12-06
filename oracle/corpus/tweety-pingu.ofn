@@ -1,0 +1,15 @@
+Prefix(:=<http://example.org/dip/tweety-pingu#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/tweety-pingu>
+Declaration(Class(:Bird)) Declaration(Class(:Penguin)) Declaration(Class(:Flies)) Declaration(Class(:HasWings))
+Declaration(NamedIndividual(:tweety)) Declaration(NamedIndividual(:pingu))
+SubClassOf(:Penguin :Bird)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :HasWings)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Penguin ObjectComplementOf(:Flies))
+ClassAssertion(:Bird :tweety)
+ClassAssertion(:Penguin :pingu)
+)

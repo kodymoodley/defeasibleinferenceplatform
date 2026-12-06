@@ -1,0 +1,10 @@
+Prefix(:=<http://example.org/dip/penguins-queries#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/penguins-queries>
+SubClassOf(ObjectIntersectionOf(<http://example.org/dip/penguins#Penguin> <http://example.org/dip/penguins#HasWings>) <http://example.org/dip/penguins#Flies>)
+SubClassOf(ObjectIntersectionOf(<http://example.org/dip/penguins#Bird> ObjectComplementOf(<http://example.org/dip/penguins#Flies>)) <http://example.org/dip/penguins#HasWings>)
+SubClassOf(ObjectUnionOf(<http://example.org/dip/penguins#Bird> <http://example.org/dip/penguins#Penguin>) <http://example.org/dip/penguins#Flies>)
+)

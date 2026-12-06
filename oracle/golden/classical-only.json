@@ -1,0 +1,254 @@
+{
+  "ontology" : "classical-only",
+  "reasoner" : "HermiT 1.3.8.413",
+  "dummyAxiomsAdded" : [ ],
+  "tboxConsistent" : true,
+  "ranking" : {
+    "ranks" : [ ],
+    "infinite" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "SubClassOf(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#B>)", "SubClassOf(<http://example.org/dip/classical-only#B> <http://example.org/dip/classical-only#C>)", "SubClassOf(<http://example.org/dip/classical-only#D> ObjectComplementOf(<http://example.org/dip/classical-only#C>))" ],
+    "uninstantiableClasses" : [ ]
+  },
+  "preferentiallyConsistent" : true,
+  "queries" : [ {
+    "class" : "<http://example.org/dip/classical-only#A>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#B>", "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#B>", "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "error" : "java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0"
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#B>", "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#B>", "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/classical-only#B>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "error" : "java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0"
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ "<http://example.org/dip/classical-only#C>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/classical-only#C>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "error" : "java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0"
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ "<http://example.org/dip/classical-only#a>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/classical-only#D>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "error" : "java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0"
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf()",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#a>)", "ClassAssertion(ObjectIntersectionOf() <http://example.org/dip/classical-only#a>)" ],
+          "instances" : [ ]
+        }
+      }
+    }
+  } ],
+  "entailments" : [ {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#B>)",
+    "rational" : true,
+    "lexicographic" : true,
+    "basicRelevant" : true,
+    "minimalRelevant" : true
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#C>)",
+    "rational" : true,
+    "lexicographic" : true,
+    "basicRelevant" : true,
+    "minimalRelevant" : true
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#A> <http://example.org/dip/classical-only#D>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#B> <http://example.org/dip/classical-only#A>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#B> <http://example.org/dip/classical-only#C>)",
+    "rational" : true,
+    "lexicographic" : true,
+    "basicRelevant" : true,
+    "minimalRelevant" : true
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#B> <http://example.org/dip/classical-only#D>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#C> <http://example.org/dip/classical-only#A>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#C> <http://example.org/dip/classical-only#B>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#C> <http://example.org/dip/classical-only#D>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#D> <http://example.org/dip/classical-only#A>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#D> <http://example.org/dip/classical-only#B>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/classical-only#D> <http://example.org/dip/classical-only#C>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  } ]
+}

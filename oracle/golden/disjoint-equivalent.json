@@ -1,0 +1,466 @@
+{
+  "ontology" : "disjoint-equivalent",
+  "reasoner" : "HermiT 1.3.8.413",
+  "dummyAxiomsAdded" : [ "~ SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> owl:Thing)" ],
+  "tboxConsistent" : true,
+  "ranking" : {
+    "ranks" : [ [ "~ DisjointClasses(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#Mammal>)", "~ EquivalentClasses(<http://example.org/dip/disjoint-equivalent#Parent> ObjectSomeValuesFrom(<http://example.org/dip/disjoint-equivalent#hasChild> <http://example.org/dip/disjoint-equivalent#Person>) )", "~ SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#HasFur>)" ], [ "~ SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> owl:Thing)" ] ],
+    "infinite" : [ "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#Person>)", "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#EggLayer>)", "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#Mammal>)" ],
+    "uninstantiableClasses" : [ ]
+  },
+  "preferentiallyConsistent" : true,
+  "queries" : [ {
+    "class" : "<http://example.org/dip/disjoint-equivalent#EggLayer>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/disjoint-equivalent#HasFur>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/disjoint-equivalent#Mammal>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/disjoint-equivalent#Parent>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/disjoint-equivalent#Person>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/disjoint-equivalent#Platypus>",
+    "closures" : {
+      "rational" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "lexicographic" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "basicRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      },
+      "minimalRelevant" : {
+        "error" : "java.lang.NullPointerException: object cannot be null"
+      }
+    }
+  } ],
+  "entailments" : [ {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#HasFur>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#Mammal>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#Parent>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#Person>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#EggLayer> <http://example.org/dip/disjoint-equivalent#Platypus>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#HasFur> <http://example.org/dip/disjoint-equivalent#EggLayer>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#HasFur> <http://example.org/dip/disjoint-equivalent#Mammal>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#HasFur> <http://example.org/dip/disjoint-equivalent#Parent>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#HasFur> <http://example.org/dip/disjoint-equivalent#Person>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#HasFur> <http://example.org/dip/disjoint-equivalent#Platypus>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#EggLayer>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#HasFur>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#Parent>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#Person>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Mammal> <http://example.org/dip/disjoint-equivalent#Platypus>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#EggLayer>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#HasFur>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#Mammal>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#Person>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Parent> <http://example.org/dip/disjoint-equivalent#Platypus>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Person> <http://example.org/dip/disjoint-equivalent#EggLayer>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Person> <http://example.org/dip/disjoint-equivalent#HasFur>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Person> <http://example.org/dip/disjoint-equivalent#Mammal>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Person> <http://example.org/dip/disjoint-equivalent#Parent>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Person> <http://example.org/dip/disjoint-equivalent#Platypus>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#EggLayer>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#HasFur>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#Mammal>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#Parent>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/disjoint-equivalent#Platypus> <http://example.org/dip/disjoint-equivalent#Person>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  } ]
+}

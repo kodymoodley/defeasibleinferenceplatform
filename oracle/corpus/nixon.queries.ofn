@@ -1,0 +1,8 @@
+Prefix(:=<http://example.org/dip/nixon-queries#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/nixon-queries>
+SubClassOf(ObjectIntersectionOf(<http://example.org/dip/nixon#Quaker> <http://example.org/dip/nixon#Republican>) <http://example.org/dip/nixon#Pacifist>)
+)
