@@ -1,0 +1,1189 @@
+agree    abox-friends                     consistent: expected true, legacy true
+agree    abox-friends                     ranks: expected [[SubClassOf(<http://example.org/dip/abox-friends#Person> ObjectAllValuesFrom(<http://example.org/dip/abox-friends#friend> <http://example.org/dip/abox-friends#Happy>)), SubClassOf(<http://example.org/dip/abox-friends#Person> ObjectComplementOf(<http://example.org/dip/abox-friends#Happy>))]], legacy [[SubClassOf(<http://example.org/dip/abox-friends#Person> ObjectAllValuesFrom(<http://example.org/dip/abox-friends#friend> <http://example.org/dip/abox-friends#Happy>)), SubClassOf(<http://example.org/dip/abox-friends#Person> ObjectComplementOf(<http://example.org/dip/abox-friends#Happy>))]]
+agree    abox-friends                     infinite rank: expected [], legacy []
+DISAGREE abox-friends                     number of extensions [rational]: expected 2, legacy 1
+agree    abox-friends                     bob : Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-friends                     bob : Happy [rational] in some extension: expected true, legacy false
+agree    abox-friends                     alice : not Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-friends                     alice : not Happy [rational] in some extension: expected true, legacy false
+agree    abox-friends                     bob : not Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-friends                     bob : not Happy [rational] in some extension: expected true, legacy false
+agree    abox-friends                     alice : Happy [rational] in every extension: expected false, legacy false
+agree    abox-friends                     alice : Happy [rational] in some extension: expected false, legacy false
+DISAGREE abox-friends                     number of extensions [basicRelevant]: expected 2, legacy 3
+agree    abox-friends                     bob : Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     bob : Happy [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-friends                     alice : not Happy [basicRelevant] in every extension: expected true, legacy false
+agree    abox-friends                     alice : not Happy [basicRelevant] in some extension: expected true, legacy true
+agree    abox-friends                     bob : not Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     bob : not Happy [basicRelevant] in some extension: expected true, legacy true
+agree    abox-friends                     alice : Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     alice : Happy [basicRelevant] in some extension: expected false, legacy false
+DISAGREE abox-friends                     number of extensions [minimalRelevant]: expected 2, legacy 3
+agree    abox-friends                     bob : Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     bob : Happy [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-friends                     alice : not Happy [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-friends                     alice : not Happy [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-friends                     bob : not Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     bob : not Happy [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-friends                     alice : Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-friends                     alice : Happy [minimalRelevant] in some extension: expected false, legacy false
+DISAGREE abox-friends                     number of extensions [lexicographic]: expected 2, legacy 1
+agree    abox-friends                     bob : Happy [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-friends                     bob : Happy [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-friends                     alice : not Happy [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-friends                     alice : not Happy [lexicographic] in some extension: expected true, legacy false
+agree    abox-friends                     bob : not Happy [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-friends                     bob : not Happy [lexicographic] in some extension: expected true, legacy false
+agree    abox-friends                     alice : Happy [lexicographic] in every extension: expected false, legacy false
+agree    abox-friends                     alice : Happy [lexicographic] in some extension: expected false, legacy false
+agree    abox-inconsistent                consistent: expected false, legacy false
+agree    abox-mammal-whale                consistent: expected true, legacy true
+agree    abox-mammal-whale                ranks: expected [[SubClassOf(<http://example.org/dip/abox-mammal-whale#Mammal> ObjectSomeValuesFrom(<http://example.org/dip/abox-mammal-whale#habitat> <http://example.org/dip/abox-mammal-whale#Land>))]], legacy [[SubClassOf(<http://example.org/dip/abox-mammal-whale#Mammal> ObjectSomeValuesFrom(<http://example.org/dip/abox-mammal-whale#habitat> <http://example.org/dip/abox-mammal-whale#Land>))]]
+agree    abox-mammal-whale                infinite rank: expected [], legacy []
+agree    abox-mammal-whale                'Mammal |~ not Whale' [rational]: expected true, legacy true
+agree    abox-mammal-whale                'Mammal |~ not Whale' [basicRelevant]: expected true, legacy true
+agree    abox-mammal-whale                'Mammal |~ not Whale' [minimalRelevant]: expected true, legacy true
+agree    abox-mammal-whale                'Mammal |~ not Whale' [lexicographic]: expected true, legacy true
+agree    abox-mammal-whale                'Whale |~ not (habitat some Land)' [rational]: expected true, legacy true
+agree    abox-mammal-whale                'Whale |~ not (habitat some Land)' [basicRelevant]: expected true, legacy true
+agree    abox-mammal-whale                'Whale |~ not (habitat some Land)' [minimalRelevant]: expected true, legacy true
+agree    abox-mammal-whale                'Whale |~ not (habitat some Land)' [lexicographic]: expected true, legacy true
+agree    abox-mammal-whale                number of extensions [rational]: expected 1, legacy 1
+DISAGREE abox-mammal-whale                a : habitat some Land [rational] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : habitat some Land [rational] in some extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [rational] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [rational] in some extension: expected true, legacy false
+agree    abox-mammal-whale                number of extensions [basicRelevant]: expected 1, legacy 1
+DISAGREE abox-mammal-whale                a : habitat some Land [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : habitat some Land [basicRelevant] in some extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [basicRelevant] in some extension: expected true, legacy false
+agree    abox-mammal-whale                number of extensions [minimalRelevant]: expected 1, legacy 1
+DISAGREE abox-mammal-whale                a : habitat some Land [minimalRelevant] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : habitat some Land [minimalRelevant] in some extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [minimalRelevant] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [minimalRelevant] in some extension: expected true, legacy false
+agree    abox-mammal-whale                number of extensions [lexicographic]: expected 1, legacy 1
+DISAGREE abox-mammal-whale                a : habitat some Land [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : habitat some Land [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-mammal-whale                a : not Whale [lexicographic] in some extension: expected true, legacy false
+agree    abox-nixon                       consistent: expected true, legacy true
+agree    abox-nixon                       ranks: expected [[SubClassOf(<http://example.org/dip/abox-nixon#Republican> ObjectComplementOf(<http://example.org/dip/abox-nixon#Pacifist>)), SubClassOf(<http://example.org/dip/abox-nixon#Quaker> <http://example.org/dip/abox-nixon#Pacifist>), SubClassOf(<http://example.org/dip/abox-nixon#Republican> <http://example.org/dip/abox-nixon#FootballFan>)]], legacy [[SubClassOf(<http://example.org/dip/abox-nixon#Republican> ObjectComplementOf(<http://example.org/dip/abox-nixon#Pacifist>)), SubClassOf(<http://example.org/dip/abox-nixon#Quaker> <http://example.org/dip/abox-nixon#Pacifist>), SubClassOf(<http://example.org/dip/abox-nixon#Republican> <http://example.org/dip/abox-nixon#FootballFan>)]]
+agree    abox-nixon                       infinite rank: expected [], legacy []
+agree    abox-nixon                       'Quaker and Republican |~ FootballFan' [rational]: expected false, legacy false
+agree    abox-nixon                       'Quaker and Republican |~ FootballFan' [basicRelevant]: expected true, legacy true
+agree    abox-nixon                       'Quaker and Republican |~ FootballFan' [minimalRelevant]: expected true, legacy true
+agree    abox-nixon                       'Quaker and Republican |~ FootballFan' [lexicographic]: expected true, legacy true
+agree    abox-nixon                       'Quaker and Republican |~ Pacifist' [rational]: expected false, legacy false
+agree    abox-nixon                       'Quaker and Republican |~ Pacifist' [basicRelevant]: expected false, legacy false
+agree    abox-nixon                       'Quaker and Republican |~ Pacifist' [minimalRelevant]: expected false, legacy false
+agree    abox-nixon                       'Quaker and Republican |~ Pacifist' [lexicographic]: expected false, legacy false
+agree    abox-nixon                       'Quaker |~ Pacifist' [rational]: expected true, legacy true
+agree    abox-nixon                       'Quaker |~ Pacifist' [basicRelevant]: expected true, legacy true
+agree    abox-nixon                       'Quaker |~ Pacifist' [minimalRelevant]: expected true, legacy true
+agree    abox-nixon                       'Quaker |~ Pacifist' [lexicographic]: expected true, legacy true
+agree    abox-nixon                       number of extensions [rational]: expected 1, legacy 1
+agree    abox-nixon                       nixon : FootballFan [rational] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : FootballFan [rational] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : Pacifist [rational] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : Pacifist [rational] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [rational] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [rational] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : Quaker [rational] in every extension: expected true, legacy true
+agree    abox-nixon                       nixon : Quaker [rational] in some extension: expected true, legacy true
+agree    abox-nixon                       number of extensions [basicRelevant]: expected 1, legacy 1
+DISAGREE abox-nixon                       nixon : FootballFan [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-nixon                       nixon : FootballFan [basicRelevant] in some extension: expected true, legacy false
+agree    abox-nixon                       nixon : Pacifist [basicRelevant] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : Pacifist [basicRelevant] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [basicRelevant] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [basicRelevant] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : Quaker [basicRelevant] in every extension: expected true, legacy true
+agree    abox-nixon                       nixon : Quaker [basicRelevant] in some extension: expected true, legacy true
+agree    abox-nixon                       number of extensions [minimalRelevant]: expected 1, legacy 1
+DISAGREE abox-nixon                       nixon : FootballFan [minimalRelevant] in every extension: expected true, legacy false
+DISAGREE abox-nixon                       nixon : FootballFan [minimalRelevant] in some extension: expected true, legacy false
+agree    abox-nixon                       nixon : Pacifist [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : Pacifist [minimalRelevant] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-nixon                       nixon : not Pacifist [minimalRelevant] in some extension: expected false, legacy false
+agree    abox-nixon                       nixon : Quaker [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-nixon                       nixon : Quaker [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-nixon                       number of extensions [lexicographic]: expected 2, legacy 1
+DISAGREE abox-nixon                       nixon : FootballFan [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-nixon                       nixon : FootballFan [lexicographic] in some extension: expected true, legacy false
+agree    abox-nixon                       nixon : Pacifist [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-nixon                       nixon : Pacifist [lexicographic] in some extension: expected true, legacy false
+agree    abox-nixon                       nixon : not Pacifist [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-nixon                       nixon : not Pacifist [lexicographic] in some extension: expected true, legacy false
+agree    abox-nixon                       nixon : Quaker [lexicographic] in every extension: expected true, legacy true
+agree    abox-nixon                       nixon : Quaker [lexicographic] in some extension: expected true, legacy true
+agree    abox-no-default-applies          consistent: expected true, legacy true
+agree    abox-no-default-applies          number of extensions [rational]: expected 1, legacy 1
+agree    abox-no-default-applies          p : HasWings [rational] in every extension: expected false, legacy false
+agree    abox-no-default-applies          p : HasWings [rational] in some extension: expected false, legacy false
+agree    abox-no-default-applies          p : Flies [rational] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [rational] in some extension: expected true, legacy true
+agree    abox-no-default-applies          number of extensions [basicRelevant]: expected 1, legacy 1
+agree    abox-no-default-applies          p : HasWings [basicRelevant] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : HasWings [basicRelevant] in some extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [basicRelevant] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [basicRelevant] in some extension: expected true, legacy true
+agree    abox-no-default-applies          number of extensions [minimalRelevant]: expected 1, legacy 1
+agree    abox-no-default-applies          p : HasWings [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : HasWings [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-no-default-applies          number of extensions [lexicographic]: expected 1, legacy 1
+DISAGREE abox-no-default-applies          p : HasWings [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-no-default-applies          p : HasWings [lexicographic] in some extension: expected true, legacy false
+agree    abox-no-default-applies          p : Flies [lexicographic] in every extension: expected true, legacy true
+agree    abox-no-default-applies          p : Flies [lexicographic] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     consistent: expected true, legacy true
+agree    abox-penguins-hunting-single     number of extensions [rational]: expected 1, legacy 1
+agree    abox-penguins-hunting-single     a : not Flies [rational] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     a : not Flies [rational] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting-single     b : Flies [rational] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     b : Flies [rational] in some extension: expected true, legacy false
+agree    abox-penguins-hunting-single     c : Fish [rational] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     c : Fish [rational] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting-single     d : Insect [rational] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     d : Insect [rational] in some extension: expected true, legacy false
+agree    abox-penguins-hunting-single     number of extensions [basicRelevant]: expected 1, legacy 1
+DISAGREE abox-penguins-hunting-single     a : not Flies [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     a : not Flies [basicRelevant] in some extension: expected true, legacy false
+agree    abox-penguins-hunting-single     b : Flies [basicRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     b : Flies [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting-single     c : Fish [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     c : Fish [basicRelevant] in some extension: expected true, legacy false
+agree    abox-penguins-hunting-single     d : Insect [basicRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     d : Insect [basicRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     number of extensions [minimalRelevant]: expected 1, legacy 1
+agree    abox-penguins-hunting-single     a : not Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     a : not Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     b : Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     b : Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     c : Fish [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     c : Fish [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     d : Insect [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     d : Insect [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting-single     number of extensions [lexicographic]: expected 1, legacy 1
+agree    abox-penguins-hunting-single     a : not Flies [lexicographic] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     a : not Flies [lexicographic] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting-single     b : Flies [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     b : Flies [lexicographic] in some extension: expected true, legacy false
+agree    abox-penguins-hunting-single     c : Fish [lexicographic] in every extension: expected true, legacy true
+agree    abox-penguins-hunting-single     c : Fish [lexicographic] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting-single     d : Insect [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting-single     d : Insect [lexicographic] in some extension: expected true, legacy false
+agree    abox-penguins-hunting            consistent: expected true, legacy true
+agree    abox-penguins-hunting            ranks: expected [[SubClassOf(<http://example.org/dip/abox-penguins-hunting#Bird> ObjectAllValuesFrom(<http://example.org/dip/abox-penguins-hunting#hunts> <http://example.org/dip/abox-penguins-hunting#Insect>)), SubClassOf(<http://example.org/dip/abox-penguins-hunting#Bird> <http://example.org/dip/abox-penguins-hunting#Flies>)], [SubClassOf(<http://example.org/dip/abox-penguins-hunting#Penguin> ObjectComplementOf(<http://example.org/dip/abox-penguins-hunting#Flies>)), SubClassOf(<http://example.org/dip/abox-penguins-hunting#Penguin> ObjectAllValuesFrom(<http://example.org/dip/abox-penguins-hunting#hunts> <http://example.org/dip/abox-penguins-hunting#Fish>))]], legacy [[SubClassOf(<http://example.org/dip/abox-penguins-hunting#Bird> ObjectAllValuesFrom(<http://example.org/dip/abox-penguins-hunting#hunts> <http://example.org/dip/abox-penguins-hunting#Insect>)), SubClassOf(<http://example.org/dip/abox-penguins-hunting#Bird> <http://example.org/dip/abox-penguins-hunting#Flies>)], [SubClassOf(<http://example.org/dip/abox-penguins-hunting#Penguin> ObjectComplementOf(<http://example.org/dip/abox-penguins-hunting#Flies>)), SubClassOf(<http://example.org/dip/abox-penguins-hunting#Penguin> ObjectAllValuesFrom(<http://example.org/dip/abox-penguins-hunting#hunts> <http://example.org/dip/abox-penguins-hunting#Fish>))]]
+agree    abox-penguins-hunting            infinite rank: expected [], legacy []
+agree    abox-penguins-hunting            'Penguin |~ hunts only Fish' [rational]: expected true, legacy true
+agree    abox-penguins-hunting            'Penguin |~ hunts only Fish' [basicRelevant]: expected true, legacy true
+agree    abox-penguins-hunting            'Penguin |~ hunts only Fish' [minimalRelevant]: expected true, legacy true
+agree    abox-penguins-hunting            'Penguin |~ hunts only Fish' [lexicographic]: expected true, legacy true
+agree    abox-penguins-hunting            'Bird |~ Flies' [rational]: expected true, legacy true
+agree    abox-penguins-hunting            'Bird |~ Flies' [basicRelevant]: expected true, legacy true
+agree    abox-penguins-hunting            'Bird |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    abox-penguins-hunting            'Bird |~ Flies' [lexicographic]: expected true, legacy true
+DISAGREE abox-penguins-hunting            number of extensions [rational]: expected 2, legacy 1
+DISAGREE abox-penguins-hunting            a : not Flies [rational] in every extension: expected false, legacy true
+agree    abox-penguins-hunting            a : not Flies [rational] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            b : Flies [rational] in every extension: expected false, legacy false
+DISAGREE abox-penguins-hunting            b : Flies [rational] in some extension: expected true, legacy false
+DISAGREE abox-penguins-hunting            c : Fish [rational] in every extension: expected false, legacy true
+agree    abox-penguins-hunting            c : Fish [rational] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            c : Insect [rational] in every extension: expected false, legacy false
+DISAGREE abox-penguins-hunting            c : Insect [rational] in some extension: expected true, legacy false
+agree    abox-penguins-hunting            a : Bird [rational] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [rational] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting            number of extensions [basicRelevant]: expected 2, legacy 1
+agree    abox-penguins-hunting            a : not Flies [basicRelevant] in every extension: expected false, legacy false
+DISAGREE abox-penguins-hunting            a : not Flies [basicRelevant] in some extension: expected true, legacy false
+agree    abox-penguins-hunting            b : Flies [basicRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            b : Flies [basicRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            c : Fish [basicRelevant] in every extension: expected false, legacy false
+DISAGREE abox-penguins-hunting            c : Fish [basicRelevant] in some extension: expected true, legacy false
+DISAGREE abox-penguins-hunting            c : Insect [basicRelevant] in every extension: expected false, legacy true
+agree    abox-penguins-hunting            c : Insect [basicRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [basicRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting            number of extensions [minimalRelevant]: expected 2, legacy 3
+DISAGREE abox-penguins-hunting            a : not Flies [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-penguins-hunting            a : not Flies [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting            b : Flies [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-penguins-hunting            b : Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            c : Fish [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-penguins-hunting            c : Fish [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            c : Insect [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-penguins-hunting            c : Insect [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting            number of extensions [lexicographic]: expected 2, legacy 1
+agree    abox-penguins-hunting            a : not Flies [lexicographic] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            a : not Flies [lexicographic] in some extension: expected true, legacy true
+DISAGREE abox-penguins-hunting            b : Flies [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-penguins-hunting            b : Flies [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-penguins-hunting            c : Fish [lexicographic] in every extension: expected false, legacy true
+agree    abox-penguins-hunting            c : Fish [lexicographic] in some extension: expected true, legacy true
+agree    abox-penguins-hunting            c : Insect [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-penguins-hunting            c : Insect [lexicographic] in some extension: expected true, legacy false
+agree    abox-penguins-hunting            a : Bird [lexicographic] in every extension: expected true, legacy true
+agree    abox-penguins-hunting            a : Bird [lexicographic] in some extension: expected true, legacy true
+DISAGREE abox-rank-repeat-inconsistent    consistent: expected false, legacy true
+agree    abox-rm-counterexample-extended  consistent: expected true, legacy true
+DISAGREE abox-rm-counterexample-extended  number of extensions [rational]: expected 2, legacy 1
+agree    abox-rm-counterexample-extended  a : B [rational] in every extension: expected false, legacy false
+agree    abox-rm-counterexample-extended  a : B [rational] in some extension: expected false, legacy false
+DISAGREE abox-rm-counterexample-extended  a : not B [rational] in every extension: expected false, legacy true
+agree    abox-rm-counterexample-extended  a : not B [rational] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample-extended  number of extensions [basicRelevant]: expected 2, legacy 1
+DISAGREE abox-rm-counterexample-extended  a : B [basicRelevant] in every extension: expected false, legacy true
+DISAGREE abox-rm-counterexample-extended  a : B [basicRelevant] in some extension: expected false, legacy true
+agree    abox-rm-counterexample-extended  a : not B [basicRelevant] in every extension: expected false, legacy false
+DISAGREE abox-rm-counterexample-extended  a : not B [basicRelevant] in some extension: expected true, legacy false
+DISAGREE abox-rm-counterexample-extended  number of extensions [minimalRelevant]: expected 2, legacy 3
+agree    abox-rm-counterexample-extended  a : B [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-rm-counterexample-extended  a : B [minimalRelevant] in some extension: expected false, legacy false
+agree    abox-rm-counterexample-extended  a : not B [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-rm-counterexample-extended  a : not B [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample-extended  number of extensions [lexicographic]: expected 2, legacy 1
+agree    abox-rm-counterexample-extended  a : B [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-rm-counterexample-extended  a : B [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-rm-counterexample-extended  a : not B [lexicographic] in every extension: expected false, legacy true
+agree    abox-rm-counterexample-extended  a : not B [lexicographic] in some extension: expected true, legacy true
+agree    abox-rm-counterexample           consistent: expected true, legacy true
+agree    abox-rm-counterexample           ranks: expected [[SubClassOf(owl:Thing ObjectIntersectionOf(<http://example.org/dip/abox-rm-counterexample#A> ObjectAllValuesFrom(<http://example.org/dip/abox-rm-counterexample#r> ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>)))), SubClassOf(owl:Thing <http://example.org/dip/abox-rm-counterexample#B>)], [SubClassOf(ObjectComplementOf(ObjectAllValuesFrom(<http://example.org/dip/abox-rm-counterexample#r> ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>))) <http://example.org/dip/abox-rm-counterexample#B>), SubClassOf(ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>) ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#B>))]], legacy [[SubClassOf(owl:Thing ObjectIntersectionOf(<http://example.org/dip/abox-rm-counterexample#A> ObjectAllValuesFrom(<http://example.org/dip/abox-rm-counterexample#r> ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>)))), SubClassOf(owl:Thing <http://example.org/dip/abox-rm-counterexample#B>)], [SubClassOf(ObjectComplementOf(ObjectAllValuesFrom(<http://example.org/dip/abox-rm-counterexample#r> ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>))) <http://example.org/dip/abox-rm-counterexample#B>), SubClassOf(ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#A>) ObjectComplementOf(<http://example.org/dip/abox-rm-counterexample#B>))]]
+agree    abox-rm-counterexample           infinite rank: expected [], legacy []
+DISAGREE abox-rm-counterexample           number of extensions [rational]: expected 2, legacy 1
+DISAGREE abox-rm-counterexample           a : B [rational] in every extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : B [rational] in some extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : A [rational] in every extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : A [rational] in some extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           number of extensions [basicRelevant]: expected 2, legacy 3
+DISAGREE abox-rm-counterexample           a : B [basicRelevant] in every extension: expected true, legacy false
+agree    abox-rm-counterexample           a : B [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample           a : A [basicRelevant] in every extension: expected true, legacy false
+agree    abox-rm-counterexample           a : A [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample           number of extensions [minimalRelevant]: expected 2, legacy 3
+DISAGREE abox-rm-counterexample           a : B [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-rm-counterexample           a : B [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample           a : A [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-rm-counterexample           a : A [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-rm-counterexample           number of extensions [lexicographic]: expected 2, legacy 1
+DISAGREE abox-rm-counterexample           a : B [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : B [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : A [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-rm-counterexample           a : A [lexicographic] in some extension: expected true, legacy false
+agree    abox-single-extension            consistent: expected true, legacy true
+agree    abox-single-extension            ranks: expected [[SubClassOf(<http://example.org/dip/abox-single-extension#Bird> <http://example.org/dip/abox-single-extension#HasWings>), SubClassOf(<http://example.org/dip/abox-single-extension#Bird> <http://example.org/dip/abox-single-extension#Flies>)], [SubClassOf(<http://example.org/dip/abox-single-extension#Penguin> ObjectComplementOf(<http://example.org/dip/abox-single-extension#Flies>))]], legacy [[SubClassOf(<http://example.org/dip/abox-single-extension#Bird> <http://example.org/dip/abox-single-extension#HasWings>), SubClassOf(<http://example.org/dip/abox-single-extension#Bird> <http://example.org/dip/abox-single-extension#Flies>)], [SubClassOf(<http://example.org/dip/abox-single-extension#Penguin> ObjectComplementOf(<http://example.org/dip/abox-single-extension#Flies>))]]
+agree    abox-single-extension            infinite rank: expected [], legacy []
+agree    abox-single-extension            number of extensions [rational]: expected 1, legacy 1
+DISAGREE abox-single-extension            tweety : Flies [rational] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : Flies [rational] in some extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : HasWings [rational] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : HasWings [rational] in some extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : not Penguin [rational] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : not Penguin [rational] in some extension: expected true, legacy false
+agree    abox-single-extension            pingu : not Flies [rational] in every extension: expected true, legacy true
+agree    abox-single-extension            pingu : not Flies [rational] in some extension: expected true, legacy true
+agree    abox-single-extension            pingu : HasWings [rational] in every extension: expected false, legacy false
+agree    abox-single-extension            pingu : HasWings [rational] in some extension: expected false, legacy false
+agree    abox-single-extension            pingu : Flies [rational] in every extension: expected false, legacy false
+agree    abox-single-extension            pingu : Flies [rational] in some extension: expected false, legacy false
+agree    abox-single-extension            number of extensions [basicRelevant]: expected 1, legacy 1
+agree    abox-single-extension            tweety : Flies [basicRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : Flies [basicRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            tweety : HasWings [basicRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : HasWings [basicRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            tweety : not Penguin [basicRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : not Penguin [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-single-extension            pingu : not Flies [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            pingu : not Flies [basicRelevant] in some extension: expected true, legacy false
+agree    abox-single-extension            pingu : HasWings [basicRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            pingu : HasWings [basicRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            pingu : Flies [basicRelevant] in every extension: expected false, legacy false
+agree    abox-single-extension            pingu : Flies [basicRelevant] in some extension: expected false, legacy false
+agree    abox-single-extension            number of extensions [minimalRelevant]: expected 1, legacy 1
+agree    abox-single-extension            tweety : Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            tweety : HasWings [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : HasWings [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            tweety : not Penguin [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            tweety : not Penguin [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            pingu : not Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            pingu : not Flies [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            pingu : HasWings [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-single-extension            pingu : HasWings [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-single-extension            pingu : Flies [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-single-extension            pingu : Flies [minimalRelevant] in some extension: expected false, legacy false
+agree    abox-single-extension            number of extensions [lexicographic]: expected 1, legacy 1
+DISAGREE abox-single-extension            tweety : Flies [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : Flies [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : HasWings [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : HasWings [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : not Penguin [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            tweety : not Penguin [lexicographic] in some extension: expected true, legacy false
+agree    abox-single-extension            pingu : not Flies [lexicographic] in every extension: expected true, legacy true
+agree    abox-single-extension            pingu : not Flies [lexicographic] in some extension: expected true, legacy true
+DISAGREE abox-single-extension            pingu : HasWings [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-single-extension            pingu : HasWings [lexicographic] in some extension: expected true, legacy false
+agree    abox-single-extension            pingu : Flies [lexicographic] in every extension: expected false, legacy false
+agree    abox-single-extension            pingu : Flies [lexicographic] in some extension: expected false, legacy false
+agree    abox-strength-order-fails        consistent: expected true, legacy true
+agree    abox-strength-order-fails        ranks: expected [[SubClassOf(<http://example.org/dip/abox-strength-order-fails#Bird> ObjectAllValuesFrom(<http://example.org/dip/abox-strength-order-fails#eats> ObjectComplementOf(<http://example.org/dip/abox-strength-order-fails#Swims>))), SubClassOf(<http://example.org/dip/abox-strength-order-fails#Fish> <http://example.org/dip/abox-strength-order-fails#Swims>), SubClassOf(<http://example.org/dip/abox-strength-order-fails#Bird> <http://example.org/dip/abox-strength-order-fails#Flies>)], [SubClassOf(<http://example.org/dip/abox-strength-order-fails#Penguin> ObjectComplementOf(<http://example.org/dip/abox-strength-order-fails#Flies>))]], legacy [[SubClassOf(<http://example.org/dip/abox-strength-order-fails#Bird> ObjectAllValuesFrom(<http://example.org/dip/abox-strength-order-fails#eats> ObjectComplementOf(<http://example.org/dip/abox-strength-order-fails#Swims>))), SubClassOf(<http://example.org/dip/abox-strength-order-fails#Fish> <http://example.org/dip/abox-strength-order-fails#Swims>), SubClassOf(<http://example.org/dip/abox-strength-order-fails#Bird> <http://example.org/dip/abox-strength-order-fails#Flies>)], [SubClassOf(<http://example.org/dip/abox-strength-order-fails#Penguin> ObjectComplementOf(<http://example.org/dip/abox-strength-order-fails#Flies>))]]
+agree    abox-strength-order-fails        infinite rank: expected [], legacy []
+agree    abox-strength-order-fails        'Penguin |~ eats only (not Swims)' [rational]: expected false, legacy false
+agree    abox-strength-order-fails        'Penguin |~ eats only (not Swims)' [basicRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ eats only (not Swims)' [minimalRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ eats only (not Swims)' [lexicographic]: expected true, legacy true
+agree    abox-strength-order-fails        'Fish |~ Swims' [rational]: expected true, legacy true
+agree    abox-strength-order-fails        'Fish |~ Swims' [basicRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Fish |~ Swims' [minimalRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Fish |~ Swims' [lexicographic]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ not Flies' [rational]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    abox-strength-order-fails        'Penguin |~ not Flies' [lexicographic]: expected true, legacy true
+agree    abox-strength-order-fails        number of extensions [rational]: expected 1, legacy 1
+DISAGREE abox-strength-order-fails        b : Swims [rational] in every extension: expected true, legacy false
+DISAGREE abox-strength-order-fails        b : Swims [rational] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        b : not Swims [rational] in every extension: expected false, legacy false
+agree    abox-strength-order-fails        b : not Swims [rational] in some extension: expected false, legacy false
+agree    abox-strength-order-fails        a : eats only (not Swims) [rational] in every extension: expected false, legacy false
+agree    abox-strength-order-fails        a : eats only (not Swims) [rational] in some extension: expected false, legacy false
+agree    abox-strength-order-fails        a : not Flies [rational] in every extension: expected true, legacy true
+agree    abox-strength-order-fails        a : not Flies [rational] in some extension: expected true, legacy true
+DISAGREE abox-strength-order-fails        number of extensions [basicRelevant]: expected 2, legacy 1
+DISAGREE abox-strength-order-fails        b : Swims [basicRelevant] in every extension: expected false, legacy true
+agree    abox-strength-order-fails        b : Swims [basicRelevant] in some extension: expected true, legacy true
+agree    abox-strength-order-fails        b : not Swims [basicRelevant] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        b : not Swims [basicRelevant] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        a : eats only (not Swims) [basicRelevant] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        a : eats only (not Swims) [basicRelevant] in some extension: expected true, legacy false
+DISAGREE abox-strength-order-fails        a : not Flies [basicRelevant] in every extension: expected true, legacy false
+DISAGREE abox-strength-order-fails        a : not Flies [basicRelevant] in some extension: expected true, legacy false
+DISAGREE abox-strength-order-fails        number of extensions [minimalRelevant]: expected 2, legacy 1
+DISAGREE abox-strength-order-fails        b : Swims [minimalRelevant] in every extension: expected false, legacy true
+agree    abox-strength-order-fails        b : Swims [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-strength-order-fails        b : not Swims [minimalRelevant] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        b : not Swims [minimalRelevant] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        a : eats only (not Swims) [minimalRelevant] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        a : eats only (not Swims) [minimalRelevant] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        a : not Flies [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-strength-order-fails        a : not Flies [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-strength-order-fails        number of extensions [lexicographic]: expected 2, legacy 1
+agree    abox-strength-order-fails        b : Swims [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        b : Swims [lexicographic] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        b : not Swims [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        b : not Swims [lexicographic] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        a : eats only (not Swims) [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-strength-order-fails        a : eats only (not Swims) [lexicographic] in some extension: expected true, legacy false
+agree    abox-strength-order-fails        a : not Flies [lexicographic] in every extension: expected true, legacy true
+agree    abox-strength-order-fails        a : not Flies [lexicographic] in some extension: expected true, legacy true
+agree    abox-two-clusters                consistent: expected true, legacy true
+DISAGREE abox-two-clusters                number of extensions [rational]: expected 4, legacy 1
+agree    abox-two-clusters                bob : Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-clusters                bob : Happy [rational] in some extension: expected true, legacy false
+agree    abox-two-clusters                dave : Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-clusters                dave : Happy [rational] in some extension: expected true, legacy false
+agree    abox-two-clusters                carol : not Happy [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-clusters                carol : not Happy [rational] in some extension: expected true, legacy false
+agree    abox-two-clusters                carol : Happy [rational] in every extension: expected false, legacy false
+agree    abox-two-clusters                carol : Happy [rational] in some extension: expected false, legacy false
+DISAGREE abox-two-clusters                number of extensions [basicRelevant]: expected 4, legacy 5
+agree    abox-two-clusters                bob : Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                bob : Happy [basicRelevant] in some extension: expected true, legacy true
+agree    abox-two-clusters                dave : Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                dave : Happy [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-two-clusters                carol : not Happy [basicRelevant] in every extension: expected true, legacy false
+agree    abox-two-clusters                carol : not Happy [basicRelevant] in some extension: expected true, legacy true
+agree    abox-two-clusters                carol : Happy [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                carol : Happy [basicRelevant] in some extension: expected false, legacy false
+DISAGREE abox-two-clusters                number of extensions [minimalRelevant]: expected 4, legacy 5
+agree    abox-two-clusters                bob : Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                bob : Happy [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-two-clusters                dave : Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                dave : Happy [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-two-clusters                carol : not Happy [minimalRelevant] in every extension: expected true, legacy false
+agree    abox-two-clusters                carol : not Happy [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-two-clusters                carol : Happy [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-clusters                carol : Happy [minimalRelevant] in some extension: expected false, legacy false
+DISAGREE abox-two-clusters                number of extensions [lexicographic]: expected 4, legacy 1
+agree    abox-two-clusters                bob : Happy [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-two-clusters                bob : Happy [lexicographic] in some extension: expected true, legacy false
+agree    abox-two-clusters                dave : Happy [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-two-clusters                dave : Happy [lexicographic] in some extension: expected true, legacy false
+DISAGREE abox-two-clusters                carol : not Happy [lexicographic] in every extension: expected true, legacy false
+DISAGREE abox-two-clusters                carol : not Happy [lexicographic] in some extension: expected true, legacy false
+agree    abox-two-clusters                carol : Happy [lexicographic] in every extension: expected false, legacy false
+agree    abox-two-clusters                carol : Happy [lexicographic] in some extension: expected false, legacy false
+agree    abox-two-extensions              consistent: expected true, legacy true
+agree    abox-two-extensions              ranks: expected [[SubClassOf(owl:Thing ObjectIntersectionOf(<http://example.org/dip/abox-two-extensions#A> ObjectAllValuesFrom(<http://example.org/dip/abox-two-extensions#r> ObjectComplementOf(<http://example.org/dip/abox-two-extensions#A>))))]], legacy [[SubClassOf(owl:Thing ObjectIntersectionOf(<http://example.org/dip/abox-two-extensions#A> ObjectAllValuesFrom(<http://example.org/dip/abox-two-extensions#r> ObjectComplementOf(<http://example.org/dip/abox-two-extensions#A>))))]]
+agree    abox-two-extensions              infinite rank: expected [], legacy []
+agree    abox-two-extensions              'Thing |~ A' [rational]: expected true, legacy true
+agree    abox-two-extensions              'Thing |~ A' [basicRelevant]: expected true, legacy true
+agree    abox-two-extensions              'Thing |~ A' [minimalRelevant]: expected true, legacy true
+agree    abox-two-extensions              'Thing |~ A' [lexicographic]: expected true, legacy true
+DISAGREE abox-two-extensions              number of extensions [rational]: expected 2, legacy 1
+agree    abox-two-extensions              a : A [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              a : A [rational] in some extension: expected true, legacy false
+agree    abox-two-extensions              b : A [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              b : A [rational] in some extension: expected true, legacy false
+agree    abox-two-extensions              b : not A [rational] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              b : not A [rational] in some extension: expected true, legacy false
+agree    abox-two-extensions              a : not A [rational] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : not A [rational] in some extension: expected false, legacy false
+agree    abox-two-extensions              a : Thing [rational] in every extension: expected true, legacy true
+agree    abox-two-extensions              a : Thing [rational] in some extension: expected true, legacy true
+DISAGREE abox-two-extensions              number of extensions [basicRelevant]: expected 2, legacy 3
+agree    abox-two-extensions              a : A [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : A [basicRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              b : A [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              b : A [basicRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              b : not A [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              b : not A [basicRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              a : not A [basicRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : not A [basicRelevant] in some extension: expected false, legacy false
+agree    abox-two-extensions              a : Thing [basicRelevant] in every extension: expected true, legacy true
+agree    abox-two-extensions              a : Thing [basicRelevant] in some extension: expected true, legacy true
+DISAGREE abox-two-extensions              number of extensions [minimalRelevant]: expected 2, legacy 3
+agree    abox-two-extensions              a : A [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : A [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              b : A [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              b : A [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              b : not A [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              b : not A [minimalRelevant] in some extension: expected true, legacy true
+agree    abox-two-extensions              a : not A [minimalRelevant] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : not A [minimalRelevant] in some extension: expected false, legacy false
+agree    abox-two-extensions              a : Thing [minimalRelevant] in every extension: expected true, legacy true
+agree    abox-two-extensions              a : Thing [minimalRelevant] in some extension: expected true, legacy true
+DISAGREE abox-two-extensions              number of extensions [lexicographic]: expected 2, legacy 1
+agree    abox-two-extensions              a : A [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              a : A [lexicographic] in some extension: expected true, legacy false
+agree    abox-two-extensions              b : A [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              b : A [lexicographic] in some extension: expected true, legacy false
+agree    abox-two-extensions              b : not A [lexicographic] in every extension: expected false, legacy false
+DISAGREE abox-two-extensions              b : not A [lexicographic] in some extension: expected true, legacy false
+agree    abox-two-extensions              a : not A [lexicographic] in every extension: expected false, legacy false
+agree    abox-two-extensions              a : not A [lexicographic] in some extension: expected false, legacy false
+agree    abox-two-extensions              a : Thing [lexicographic] in every extension: expected true, legacy true
+agree    abox-two-extensions              a : Thing [lexicographic] in some extension: expected true, legacy true
+agree    boss-worker                      consistent: expected true, legacy true
+agree    boss-worker                      ranks: expected [[SubClassOf(<http://example.org/dip/boss-worker#Worker> ObjectSomeValuesFrom(<http://example.org/dip/boss-worker#hasSuperior> <http://example.org/dip/boss-worker#Boss>))], [SubClassOf(<http://example.org/dip/boss-worker#Boss> <http://example.org/dip/boss-worker#Responsible>)]], legacy [[SubClassOf(<http://example.org/dip/boss-worker#Worker> ObjectSomeValuesFrom(<http://example.org/dip/boss-worker#hasSuperior> <http://example.org/dip/boss-worker#Boss>))], [SubClassOf(<http://example.org/dip/boss-worker#Boss> <http://example.org/dip/boss-worker#Responsible>)]]
+agree    boss-worker                      infinite rank: expected [], legacy []
+DISAGREE boss-worker                      'Worker |~ hasSuperior some (Boss and Responsible)' [rational]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ hasSuperior some (Boss and Responsible)' [basicRelevant]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ hasSuperior some (Boss and Responsible)' [minimalRelevant]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ hasSuperior some (Boss and Responsible)' [lexicographic]: expected false, legacy true
+agree    boss-worker                      'Worker |~ hasSuperior some Boss' [rational]: expected true, legacy true
+agree    boss-worker                      'Worker |~ hasSuperior some Boss' [basicRelevant]: expected true, legacy true
+agree    boss-worker                      'Worker |~ hasSuperior some Boss' [minimalRelevant]: expected true, legacy true
+agree    boss-worker                      'Worker |~ hasSuperior some Boss' [lexicographic]: expected true, legacy true
+agree    boss-worker                      'Boss |~ Responsible' [rational]: expected true, legacy true
+agree    boss-worker                      'Boss |~ Responsible' [basicRelevant]: expected true, legacy true
+agree    boss-worker                      'Boss |~ Responsible' [minimalRelevant]: expected true, legacy true
+agree    boss-worker                      'Boss |~ Responsible' [lexicographic]: expected true, legacy true
+DISAGREE boss-worker                      'Worker |~ Nothing' [rational]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ Nothing' [basicRelevant]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ Nothing' [minimalRelevant]: expected false, legacy true
+DISAGREE boss-worker                      'Worker |~ Nothing' [lexicographic]: expected false, legacy true
+agree    boss-worker                      'Boss |~ hasSuperior some Boss' [rational]: expected false, legacy false
+agree    boss-worker                      'Boss |~ hasSuperior some Boss' [basicRelevant]: expected false, legacy false
+agree    boss-worker                      'Boss |~ hasSuperior some Boss' [minimalRelevant]: expected false, legacy false
+agree    boss-worker                      'Boss |~ hasSuperior some Boss' [lexicographic]: expected false, legacy false
+agree    classical-only                   consistent: expected true, legacy true
+agree    classical-only                   ranks: expected [], legacy []
+agree    classical-only                   infinite rank: expected [], legacy []
+agree    classical-only                   'A |~ C' [rational]: expected true, legacy true
+agree    classical-only                   'A |~ C' [basicRelevant]: expected true, legacy true
+agree    classical-only                   'A |~ C' [minimalRelevant]: expected true, legacy true
+agree    classical-only                   'A |~ C' [lexicographic]: expected true, legacy true
+agree    classical-only                   'D |~ not C' [rational]: expected true, legacy true
+agree    classical-only                   'D |~ not C' [basicRelevant]: expected true, legacy true
+agree    classical-only                   'D |~ not C' [minimalRelevant]: expected true, legacy true
+agree    classical-only                   'D |~ not C' [lexicographic]: expected true, legacy true
+agree    classical-only                   'A |~ D' [rational]: expected false, legacy false
+agree    classical-only                   'A |~ D' [basicRelevant]: expected false, legacy false
+agree    classical-only                   'A |~ D' [minimalRelevant]: expected false, legacy false
+agree    classical-only                   'A |~ D' [lexicographic]: expected false, legacy false
+agree    classical-only                   'A SubClassOf C' [rational]: expected true, legacy true
+agree    classical-only                   'A SubClassOf C' [basicRelevant]: expected true, legacy true
+agree    classical-only                   'A SubClassOf C' [minimalRelevant]: expected true, legacy true
+agree    classical-only                   'A SubClassOf C' [lexicographic]: expected true, legacy true
+agree    classical-only                   number of extensions [rational]: expected 1, legacy 1
+agree    classical-only                   a : C [rational] in every extension: expected true, legacy true
+agree    classical-only                   a : C [rational] in some extension: expected true, legacy true
+agree    classical-only                   a : D [rational] in every extension: expected false, legacy false
+agree    classical-only                   a : D [rational] in some extension: expected false, legacy false
+agree    classical-only                   a : not D [rational] in every extension: expected true, legacy true
+agree    classical-only                   a : not D [rational] in some extension: expected true, legacy true
+agree    classical-only                   number of extensions [basicRelevant]: expected 1, legacy 1
+agree    classical-only                   a : C [basicRelevant] in every extension: expected true, legacy true
+agree    classical-only                   a : C [basicRelevant] in some extension: expected true, legacy true
+agree    classical-only                   a : D [basicRelevant] in every extension: expected false, legacy false
+agree    classical-only                   a : D [basicRelevant] in some extension: expected false, legacy false
+agree    classical-only                   a : not D [basicRelevant] in every extension: expected true, legacy true
+agree    classical-only                   a : not D [basicRelevant] in some extension: expected true, legacy true
+agree    classical-only                   number of extensions [minimalRelevant]: expected 1, legacy 1
+agree    classical-only                   a : C [minimalRelevant] in every extension: expected true, legacy true
+agree    classical-only                   a : C [minimalRelevant] in some extension: expected true, legacy true
+agree    classical-only                   a : D [minimalRelevant] in every extension: expected false, legacy false
+agree    classical-only                   a : D [minimalRelevant] in some extension: expected false, legacy false
+agree    classical-only                   a : not D [minimalRelevant] in every extension: expected true, legacy true
+agree    classical-only                   a : not D [minimalRelevant] in some extension: expected true, legacy true
+ERROR    classical-only                   a : C [lexicographic]: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+ERROR    classical-only                   a : D [lexicographic]: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+ERROR    classical-only                   a : not D [lexicographic]: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+agree    complex-antecedent               consistent: expected true, legacy true
+agree    complex-antecedent               ranks: expected [[SubClassOf(<http://example.org/dip/complex-antecedent#Bird> <http://example.org/dip/complex-antecedent#Flies>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/complex-antecedent#Bird> ObjectSomeValuesFrom(<http://example.org/dip/complex-antecedent#livesIn> <http://example.org/dip/complex-antecedent#Antarctica>)) ObjectComplementOf(<http://example.org/dip/complex-antecedent#Flies>))]], legacy [[SubClassOf(<http://example.org/dip/complex-antecedent#Bird> <http://example.org/dip/complex-antecedent#Flies>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/complex-antecedent#Bird> ObjectSomeValuesFrom(<http://example.org/dip/complex-antecedent#livesIn> <http://example.org/dip/complex-antecedent#Antarctica>)) ObjectComplementOf(<http://example.org/dip/complex-antecedent#Flies>))]]
+agree    complex-antecedent               infinite rank: expected [], legacy []
+agree    complex-antecedent               'Bird and (livesIn some Antarctica) |~ not Flies' [rational]: expected true, legacy true
+agree    complex-antecedent               'Bird and (livesIn some Antarctica) |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird and (livesIn some Antarctica) |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird and (livesIn some Antarctica) |~ not Flies' [lexicographic]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ not (livesIn some Antarctica)' [rational]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ not (livesIn some Antarctica)' [basicRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ not (livesIn some Antarctica)' [minimalRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ not (livesIn some Antarctica)' [lexicographic]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ Flies' [rational]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ Flies' [basicRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    complex-antecedent               'Bird |~ Flies' [lexicographic]: expected true, legacy true
+agree    defeasible-disjoint-equivalent   consistent: expected true, legacy true
+ERROR    defeasible-disjoint-equivalent   'Platypus |~ HasFur' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Platypus |~ HasFur' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Platypus |~ HasFur' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Platypus |~ HasFur' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not EggLayer' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not EggLayer' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not EggLayer' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not EggLayer' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'EggLayer |~ not Mammal' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'EggLayer |~ not Mammal' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'EggLayer |~ not Mammal' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'EggLayer |~ not Mammal' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not Platypus' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not Platypus' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not Platypus' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal |~ not Platypus' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal or EggLayer |~ not (Mammal and EggLayer)' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal or EggLayer |~ not (Mammal and EggLayer)' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal or EggLayer |~ not (Mammal and EggLayer)' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Mammal or EggLayer |~ not (Mammal and EggLayer)' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Parent |~ hasChild some Person' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Parent |~ hasChild some Person' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Parent |~ hasChild some Person' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'Parent |~ hasChild some Person' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'hasChild some Person |~ Parent' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'hasChild some Person |~ Parent' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'hasChild some Person |~ Parent' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'hasChild some Person |~ Parent' [lexicographic]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'CatDog |~ not Fish' [rational]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'CatDog |~ not Fish' [basicRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'CatDog |~ not Fish' [minimalRelevant]: java.lang.NullPointerException: object cannot be null
+ERROR    defeasible-disjoint-equivalent   'CatDog |~ not Fish' [lexicographic]: java.lang.NullPointerException: object cannot be null
+agree    drowning-penguins                consistent: expected true, legacy true
+agree    drowning-penguins                ranks: expected [[SubClassOf(<http://example.org/dip/drowning-penguins#Bird> <http://example.org/dip/drowning-penguins#Flies>), SubClassOf(<http://example.org/dip/drowning-penguins#Bird> <http://example.org/dip/drowning-penguins#HasWings>)], [SubClassOf(<http://example.org/dip/drowning-penguins#Penguin> ObjectComplementOf(<http://example.org/dip/drowning-penguins#Flies>))]], legacy [[SubClassOf(<http://example.org/dip/drowning-penguins#Bird> <http://example.org/dip/drowning-penguins#Flies>), SubClassOf(<http://example.org/dip/drowning-penguins#Bird> <http://example.org/dip/drowning-penguins#HasWings>)], [SubClassOf(<http://example.org/dip/drowning-penguins#Penguin> ObjectComplementOf(<http://example.org/dip/drowning-penguins#Flies>))]]
+agree    drowning-penguins                infinite rank: expected [], legacy []
+agree    drowning-penguins                'Robin |~ HasWings' [rational]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ HasWings' [basicRelevant]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ HasWings' [minimalRelevant]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ HasWings' [lexicographic]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ HasWings' [rational]: expected false, legacy false
+agree    drowning-penguins                'Penguin |~ HasWings' [basicRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ HasWings' [minimalRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ HasWings' [lexicographic]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ not Flies' [rational]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin |~ not Flies' [lexicographic]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ not Penguin' [rational]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ not Penguin' [basicRelevant]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ not Penguin' [minimalRelevant]: expected true, legacy true
+agree    drowning-penguins                'Robin |~ not Penguin' [lexicographic]: expected true, legacy true
+agree    drowning-penguins                'Penguin and HasWings |~ not Flies' [rational]: expected true, legacy true
+agree    drowning-penguins                'Penguin and HasWings |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin and HasWings |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    drowning-penguins                'Penguin and HasWings |~ not Flies' [lexicographic]: expected true, legacy true
+agree    inconsistent-defaults            consistent: expected false, legacy false
+agree    inconsistent-tbox                consistent: expected false, legacy false
+agree    lc-cardinality                   consistent: expected true, legacy true
+agree    lc-cardinality                   ranks: expected [[SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#E>), SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#A>), SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#B>)]], legacy [[SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#E>), SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#A>), SubClassOf(<http://example.org/dip/lc-cardinality#C> <http://example.org/dip/lc-cardinality#B>)]]
+agree    lc-cardinality                   infinite rank: expected [], legacy []
+agree    lc-cardinality                   'X |~ B' [rational]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B' [basicRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B' [minimalRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B' [lexicographic]: expected true, legacy true
+agree    lc-cardinality                   'X |~ B and E' [rational]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B and E' [basicRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B and E' [minimalRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ B and E' [lexicographic]: expected true, legacy true
+agree    lc-cardinality                   'X |~ not A' [rational]: expected false, legacy false
+agree    lc-cardinality                   'X |~ not A' [basicRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ not A' [minimalRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ not A' [lexicographic]: expected true, legacy true
+agree    lc-cardinality                   'X |~ A' [rational]: expected false, legacy false
+agree    lc-cardinality                   'X |~ A' [basicRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ A' [minimalRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ A' [lexicographic]: expected false, legacy false
+agree    lc-cardinality                   'X |~ Nothing' [rational]: expected false, legacy false
+agree    lc-cardinality                   'X |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    lc-cardinality                   'X |~ Nothing' [lexicographic]: expected false, legacy false
+agree    lc-cardinality                   'C |~ A and B and E' [rational]: expected true, legacy true
+agree    lc-cardinality                   'C |~ A and B and E' [basicRelevant]: expected true, legacy true
+agree    lc-cardinality                   'C |~ A and B and E' [minimalRelevant]: expected true, legacy true
+agree    lc-cardinality                   'C |~ A and B and E' [lexicographic]: expected true, legacy true
+agree    lc-cardinality                   'C |~ not X' [rational]: expected true, legacy true
+agree    lc-cardinality                   'C |~ not X' [basicRelevant]: expected true, legacy true
+agree    lc-cardinality                   'C |~ not X' [minimalRelevant]: expected true, legacy true
+agree    lc-cardinality                   'C |~ not X' [lexicographic]: expected true, legacy true
+agree    lc-priority                      consistent: expected true, legacy true
+agree    lc-priority                      ranks: expected [[SubClassOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#B>), SubClassOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#C>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#X>) ObjectIntersectionOf(ObjectComplementOf(<http://example.org/dip/lc-priority#B>) ObjectComplementOf(<http://example.org/dip/lc-priority#C>)))]], legacy [[SubClassOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#B>), SubClassOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#C>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/lc-priority#A> <http://example.org/dip/lc-priority#X>) ObjectIntersectionOf(ObjectComplementOf(<http://example.org/dip/lc-priority#B>) ObjectComplementOf(<http://example.org/dip/lc-priority#C>)))]]
+agree    lc-priority                      infinite rank: expected [], legacy []
+agree    lc-priority                      'A and X |~ not B' [rational]: expected true, legacy true
+agree    lc-priority                      'A and X |~ not B' [basicRelevant]: expected true, legacy true
+agree    lc-priority                      'A and X |~ not B' [minimalRelevant]: expected true, legacy true
+agree    lc-priority                      'A and X |~ not B' [lexicographic]: expected true, legacy true
+agree    lc-priority                      'A and X |~ B' [rational]: expected false, legacy false
+agree    lc-priority                      'A and X |~ B' [basicRelevant]: expected false, legacy false
+agree    lc-priority                      'A and X |~ B' [minimalRelevant]: expected false, legacy false
+agree    lc-priority                      'A and X |~ B' [lexicographic]: expected false, legacy false
+agree    lc-priority                      'A |~ B' [rational]: expected true, legacy true
+agree    lc-priority                      'A |~ B' [basicRelevant]: expected true, legacy true
+agree    lc-priority                      'A |~ B' [minimalRelevant]: expected true, legacy true
+agree    lc-priority                      'A |~ B' [lexicographic]: expected true, legacy true
+agree    lc-priority                      'A |~ not X' [rational]: expected true, legacy true
+agree    lc-priority                      'A |~ not X' [basicRelevant]: expected true, legacy true
+agree    lc-priority                      'A |~ not X' [minimalRelevant]: expected true, legacy true
+agree    lc-priority                      'A |~ not X' [lexicographic]: expected true, legacy true
+agree    lc-tie-lower-rank                consistent: expected true, legacy true
+agree    lc-tie-lower-rank                ranks: expected [[SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#B>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#A>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#G>)], [SubClassOf(<http://example.org/dip/lc-tie-lower-rank#Y> <http://example.org/dip/lc-tie-lower-rank#P>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#Y> <http://example.org/dip/lc-tie-lower-rank#Q>)]], legacy [[SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#B>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#A>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#C> <http://example.org/dip/lc-tie-lower-rank#G>)], [SubClassOf(<http://example.org/dip/lc-tie-lower-rank#Y> <http://example.org/dip/lc-tie-lower-rank#P>), SubClassOf(<http://example.org/dip/lc-tie-lower-rank#Y> <http://example.org/dip/lc-tie-lower-rank#Q>)]]
+agree    lc-tie-lower-rank                infinite rank: expected [], legacy []
+agree    lc-tie-lower-rank                'Z |~ P' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ P' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ P' [minimalRelevant]: expected false, legacy false
+DISAGREE lc-tie-lower-rank                'Z |~ P' [lexicographic]: expected true, legacy false
+agree    lc-tie-lower-rank                'Z |~ B and G' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ B and G' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ B and G' [minimalRelevant]: expected false, legacy false
+DISAGREE lc-tie-lower-rank                'Z |~ B and G' [lexicographic]: expected true, legacy false
+agree    lc-tie-lower-rank                'Z |~ not Q' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ not Q' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ not Q' [minimalRelevant]: expected false, legacy false
+DISAGREE lc-tie-lower-rank                'Z |~ not Q' [lexicographic]: expected true, legacy false
+agree    lc-tie-lower-rank                'Z |~ Q' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Q' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Q' [minimalRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Q' [lexicographic]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ A' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ A' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ A' [minimalRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ A' [lexicographic]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Nothing' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    lc-tie-lower-rank                'Z |~ Nothing' [lexicographic]: expected false, legacy false
+agree    lc-tie-lower-rank                'Y |~ P and Q' [rational]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ P and Q' [basicRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ P and Q' [minimalRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ P and Q' [lexicographic]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ B' [rational]: expected false, legacy false
+agree    lc-tie-lower-rank                'Y |~ B' [basicRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ B' [minimalRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ B' [lexicographic]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ not Z' [rational]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ not Z' [basicRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ not Z' [minimalRelevant]: expected true, legacy true
+agree    lc-tie-lower-rank                'Y |~ not Z' [lexicographic]: expected true, legacy true
+agree    lc-two-bases                     consistent: expected true, legacy true
+agree    lc-two-bases                     ranks: expected [[SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#E>), SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#C>), SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#B>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#X>) ObjectComplementOf(ObjectIntersectionOf(<http://example.org/dip/lc-two-bases#B> <http://example.org/dip/lc-two-bases#C>)))]], legacy [[SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#E>), SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#C>), SubClassOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#B>)], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/lc-two-bases#A> <http://example.org/dip/lc-two-bases#X>) ObjectComplementOf(ObjectIntersectionOf(<http://example.org/dip/lc-two-bases#B> <http://example.org/dip/lc-two-bases#C>)))]]
+agree    lc-two-bases                     infinite rank: expected [], legacy []
+agree    lc-two-bases                     'A and X |~ E' [rational]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ E' [basicRelevant]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ E' [minimalRelevant]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ E' [lexicographic]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ B or C' [rational]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B or C' [basicRelevant]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B or C' [minimalRelevant]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B or C' [lexicographic]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ B' [rational]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B' [basicRelevant]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B' [minimalRelevant]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ B' [lexicographic]: expected false, legacy false
+agree    lc-two-bases                     'A and X |~ not (B and C)' [rational]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ not (B and C)' [basicRelevant]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ not (B and C)' [minimalRelevant]: expected true, legacy true
+agree    lc-two-bases                     'A and X |~ not (B and C)' [lexicographic]: expected true, legacy true
+agree    preferential-tocl-example-2      consistent: expected true, legacy true
+agree    preferential-tocl-example-2      ranks: expected [[SubClassOf(<http://example.org/dip/preferential-tocl-example-2#Bird> <http://example.org/dip/preferential-tocl-example-2#Flies>), SubClassOf(<http://example.org/dip/preferential-tocl-example-2#Bird> <http://example.org/dip/preferential-tocl-example-2#HasWings>)]], legacy [[SubClassOf(<http://example.org/dip/preferential-tocl-example-2#Bird> <http://example.org/dip/preferential-tocl-example-2#Flies>), SubClassOf(<http://example.org/dip/preferential-tocl-example-2#Bird> <http://example.org/dip/preferential-tocl-example-2#HasWings>)]]
+agree    preferential-tocl-example-2      infinite rank: expected [], legacy []
+agree    preferential-tocl-example-2      'Penguin |~ HasWings' [rational]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ HasWings' [basicRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ HasWings' [minimalRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ HasWings' [lexicographic]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ Flies' [rational]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ Flies' [lexicographic]: expected true, legacy true
+agree    preferential-tocl-example-2      'Bird |~ Flies and HasWings' [rational]: expected true, legacy true
+agree    preferential-tocl-example-2      'Bird |~ Flies and HasWings' [basicRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Bird |~ Flies and HasWings' [minimalRelevant]: expected true, legacy true
+agree    preferential-tocl-example-2      'Bird |~ Flies and HasWings' [lexicographic]: expected true, legacy true
+agree    preferential-tocl-example-2      'Penguin |~ Nothing' [rational]: expected false, legacy false
+agree    preferential-tocl-example-2      'Penguin |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    preferential-tocl-example-2      'Penguin |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    preferential-tocl-example-2      'Penguin |~ Nothing' [lexicographic]: expected false, legacy false
+agree    preferential-vs-rational         consistent: expected true, legacy true
+agree    preferential-vs-rational         ranks: expected [[SubClassOf(ObjectIntersectionOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#Flies>) <http://example.org/dip/preferential-vs-rational#Migrates>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#Flies>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bat> <http://example.org/dip/preferential-vs-rational#Flies>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#HasWings>)], [SubClassOf(<http://example.org/dip/preferential-vs-rational#Penguin> ObjectComplementOf(<http://example.org/dip/preferential-vs-rational#Flies>))]], legacy [[SubClassOf(ObjectIntersectionOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#Flies>) <http://example.org/dip/preferential-vs-rational#Migrates>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#Flies>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bat> <http://example.org/dip/preferential-vs-rational#Flies>), SubClassOf(<http://example.org/dip/preferential-vs-rational#Bird> <http://example.org/dip/preferential-vs-rational#HasWings>)], [SubClassOf(<http://example.org/dip/preferential-vs-rational#Penguin> ObjectComplementOf(<http://example.org/dip/preferential-vs-rational#Flies>))]]
+agree    preferential-vs-rational         infinite rank: expected [], legacy []
+agree    preferential-vs-rational         'Bird |~ Flies and HasWings' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Flies and HasWings' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Flies and HasWings' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Flies and HasWings' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Flies |~ HasWings' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Flies |~ HasWings' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Flies |~ HasWings' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Flies |~ HasWings' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Bird or Bat |~ Flies' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird or Bat |~ Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird or Bat |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird or Bat |~ Flies' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Migrates' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Migrates' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Migrates' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ Migrates' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ not Penguin' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ not Penguin' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ not Penguin' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird |~ not Penguin' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ Bird and not Flies' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ Bird and not Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ Bird and not Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ Bird and not Flies' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Flies' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Flies' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Red |~ Flies' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Red |~ Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Red |~ Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Bird and Red |~ Flies' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Migrates' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Migrates' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Migrates' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Robin |~ Migrates' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'not Flies |~ not Bird' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'not Flies |~ not Bird' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'not Flies |~ not Bird' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'not Flies |~ not Bird' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin or Robin |~ not Penguin' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin or Robin |~ not Penguin' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin or Robin |~ not Penguin' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin or Robin |~ not Penguin' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin and Robin |~ not Flies' [rational]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin and Robin |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin and Robin |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin and Robin |~ not Flies' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ HasWings' [rational]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ HasWings' [basicRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ HasWings' [minimalRelevant]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ HasWings' [lexicographic]: expected true, legacy true
+agree    preferential-vs-rational         'Penguin |~ Migrates' [rational]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Migrates' [basicRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Migrates' [minimalRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Migrates' [lexicographic]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Flies' [rational]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Flies' [basicRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Flies' [minimalRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Flies' [lexicographic]: expected false, legacy false
+agree    preferential-vs-rational         'Bird |~ not Bat' [rational]: expected false, legacy false
+agree    preferential-vs-rational         'Bird |~ not Bat' [basicRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Bird |~ not Bat' [minimalRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Bird |~ not Bat' [lexicographic]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Nothing' [rational]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    preferential-vs-rational         'Penguin |~ Nothing' [lexicographic]: expected false, legacy false
+agree    rank-repeat-iswc                 consistent: expected true, legacy true
+DISAGREE rank-repeat-iswc                 ranks: expected [], legacy [[SubClassOf(<http://example.org/dip/rank-repeat-iswc#F> ObjectSomeValuesFrom(<http://example.org/dip/rank-repeat-iswc#r> <http://example.org/dip/rank-repeat-iswc#C>))]]
+DISAGREE rank-repeat-iswc                 infinite rank: expected [SubClassOf(<http://example.org/dip/rank-repeat-iswc#C> ObjectComplementOf(<http://example.org/dip/rank-repeat-iswc#D>)), SubClassOf(<http://example.org/dip/rank-repeat-iswc#F> ObjectSomeValuesFrom(<http://example.org/dip/rank-repeat-iswc#r> <http://example.org/dip/rank-repeat-iswc#C>)), SubClassOf(<http://example.org/dip/rank-repeat-iswc#C> <http://example.org/dip/rank-repeat-iswc#E>)], legacy [SubClassOf(<http://example.org/dip/rank-repeat-iswc#C> ObjectComplementOf(<http://example.org/dip/rank-repeat-iswc#D>)), SubClassOf(<http://example.org/dip/rank-repeat-iswc#C> <http://example.org/dip/rank-repeat-iswc#E>)]
+DISAGREE rank-repeat-iswc                 'F |~ Nothing' [rational]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F |~ Nothing' [basicRelevant]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F |~ Nothing' [minimalRelevant]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F |~ Nothing' [lexicographic]: expected true, legacy false
+agree    rank-repeat-iswc                 'C |~ Nothing' [rational]: expected true, legacy true
+agree    rank-repeat-iswc                 'C |~ Nothing' [basicRelevant]: expected true, legacy true
+agree    rank-repeat-iswc                 'C |~ Nothing' [minimalRelevant]: expected true, legacy true
+agree    rank-repeat-iswc                 'C |~ Nothing' [lexicographic]: expected true, legacy true
+DISAGREE rank-repeat-iswc                 'F SubClassOf Nothing' [rational]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F SubClassOf Nothing' [basicRelevant]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F SubClassOf Nothing' [minimalRelevant]: expected true, legacy false
+DISAGREE rank-repeat-iswc                 'F SubClassOf Nothing' [lexicographic]: expected true, legacy false
+agree    rank-repeat-iswc                 'E |~ D' [rational]: expected true, legacy true
+agree    rank-repeat-iswc                 'E |~ D' [basicRelevant]: expected true, legacy true
+agree    rank-repeat-iswc                 'E |~ D' [minimalRelevant]: expected true, legacy true
+agree    rank-repeat-iswc                 'E |~ D' [lexicographic]: expected true, legacy true
+agree    rank-repeat-iswc                 'E |~ Nothing' [rational]: expected false, legacy false
+agree    rank-repeat-iswc                 'E |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    rank-repeat-iswc                 'E |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    rank-repeat-iswc                 'E |~ Nothing' [lexicographic]: expected false, legacy false
+agree    rank-repeat-tocl                 consistent: expected true, legacy true
+DISAGREE rank-repeat-tocl                 ranks: expected [[SubClassOf(<http://example.org/dip/rank-repeat-tocl#B> <http://example.org/dip/rank-repeat-tocl#C>)]], legacy [[SubClassOf(<http://example.org/dip/rank-repeat-tocl#E> ObjectSomeValuesFrom(<http://example.org/dip/rank-repeat-tocl#r> <http://example.org/dip/rank-repeat-tocl#A>)), SubClassOf(<http://example.org/dip/rank-repeat-tocl#B> <http://example.org/dip/rank-repeat-tocl#C>)]]
+DISAGREE rank-repeat-tocl                 infinite rank: expected [SubClassOf(<http://example.org/dip/rank-repeat-tocl#A> <http://example.org/dip/rank-repeat-tocl#D>), SubClassOf(<http://example.org/dip/rank-repeat-tocl#E> ObjectSomeValuesFrom(<http://example.org/dip/rank-repeat-tocl#r> <http://example.org/dip/rank-repeat-tocl#A>))], legacy [SubClassOf(<http://example.org/dip/rank-repeat-tocl#A> <http://example.org/dip/rank-repeat-tocl#D>)]
+DISAGREE rank-repeat-tocl                 'E |~ Nothing' [rational]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E |~ Nothing' [basicRelevant]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E |~ Nothing' [minimalRelevant]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E |~ Nothing' [lexicographic]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E SubClassOf Nothing' [rational]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E SubClassOf Nothing' [basicRelevant]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E SubClassOf Nothing' [minimalRelevant]: expected true, legacy false
+DISAGREE rank-repeat-tocl                 'E SubClassOf Nothing' [lexicographic]: expected true, legacy false
+agree    rank-repeat-tocl                 'A |~ Nothing' [rational]: expected true, legacy true
+agree    rank-repeat-tocl                 'A |~ Nothing' [basicRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'A |~ Nothing' [minimalRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'A |~ Nothing' [lexicographic]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ C' [rational]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ C' [basicRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ C' [minimalRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ C' [lexicographic]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ not A' [rational]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ not A' [basicRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ not A' [minimalRelevant]: expected true, legacy true
+agree    rank-repeat-tocl                 'B |~ not A' [lexicographic]: expected true, legacy true
+agree    rank-repeat-tocl                 'B SubClassOf C' [rational]: expected false, legacy false
+agree    rank-repeat-tocl                 'B SubClassOf C' [basicRelevant]: expected false, legacy false
+agree    rank-repeat-tocl                 'B SubClassOf C' [minimalRelevant]: expected false, legacy false
+agree    rank-repeat-tocl                 'B SubClassOf C' [lexicographic]: expected false, legacy false
+agree    rc-meningitis                    consistent: expected true, legacy true
+agree    rc-meningitis                    ranks: expected [[SubClassOf(<http://example.org/dip/rc-meningitis#Men> ObjectComplementOf(<http://example.org/dip/rc-meningitis#Fatal>))], [SubClassOf(<http://example.org/dip/rc-meningitis#BactMen> <http://example.org/dip/rc-meningitis#Fatal>)]], legacy [[SubClassOf(<http://example.org/dip/rc-meningitis#Men> ObjectComplementOf(<http://example.org/dip/rc-meningitis#Fatal>))], [SubClassOf(<http://example.org/dip/rc-meningitis#BactMen> <http://example.org/dip/rc-meningitis#Fatal>)]]
+agree    rc-meningitis                    infinite rank: expected [], legacy []
+agree    rc-meningitis                    'VirMen |~ not Fatal' [rational]: expected true, legacy true
+agree    rc-meningitis                    'VirMen |~ not Fatal' [basicRelevant]: expected true, legacy true
+agree    rc-meningitis                    'VirMen |~ not Fatal' [minimalRelevant]: expected true, legacy true
+agree    rc-meningitis                    'VirMen |~ not Fatal' [lexicographic]: expected true, legacy true
+agree    rc-meningitis                    'BactMen |~ not Fatal' [rational]: expected false, legacy false
+agree    rc-meningitis                    'BactMen |~ not Fatal' [basicRelevant]: expected false, legacy false
+agree    rc-meningitis                    'BactMen |~ not Fatal' [minimalRelevant]: expected false, legacy false
+agree    rc-meningitis                    'BactMen |~ not Fatal' [lexicographic]: expected false, legacy false
+agree    rc-meningitis                    'BactMen |~ Fatal' [rational]: expected true, legacy true
+agree    rc-meningitis                    'BactMen |~ Fatal' [basicRelevant]: expected true, legacy true
+agree    rc-meningitis                    'BactMen |~ Fatal' [minimalRelevant]: expected true, legacy true
+agree    rc-meningitis                    'BactMen |~ Fatal' [lexicographic]: expected true, legacy true
+agree    rc-meningitis                    'Men |~ not BactMen' [rational]: expected true, legacy true
+agree    rc-meningitis                    'Men |~ not BactMen' [basicRelevant]: expected true, legacy true
+agree    rc-meningitis                    'Men |~ not BactMen' [minimalRelevant]: expected true, legacy true
+agree    rc-meningitis                    'Men |~ not BactMen' [lexicographic]: expected true, legacy true
+agree    rc-meningitis                    'BactMen SubClassOf Fatal' [rational]: expected false, legacy false
+agree    rc-meningitis                    'BactMen SubClassOf Fatal' [basicRelevant]: expected false, legacy false
+agree    rc-meningitis                    'BactMen SubClassOf Fatal' [minimalRelevant]: expected false, legacy false
+agree    rc-meningitis                    'BactMen SubClassOf Fatal' [lexicographic]: expected false, legacy false
+agree    rc-students                      consistent: expected true, legacy true
+agree    rc-students                      ranks: expected [[SubClassOf(<http://example.org/dip/rc-students#Student> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>)))], [SubClassOf(<http://example.org/dip/rc-students#EmpStud> ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>))], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/rc-students#EmpStud> <http://example.org/dip/rc-students#Parent>) ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>)))]], legacy [[SubClassOf(<http://example.org/dip/rc-students#Student> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>)))], [SubClassOf(<http://example.org/dip/rc-students#EmpStud> ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>))], [SubClassOf(ObjectIntersectionOf(<http://example.org/dip/rc-students#EmpStud> <http://example.org/dip/rc-students#Parent>) ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/rc-students#pays> <http://example.org/dip/rc-students#Tax>)))]]
+agree    rc-students                      infinite rank: expected [], legacy []
+agree    rc-students                      'Student |~ not (pays some Tax)' [rational]: expected true, legacy true
+agree    rc-students                      'Student |~ not (pays some Tax)' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'Student |~ not (pays some Tax)' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'Student |~ not (pays some Tax)' [lexicographic]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ pays some Tax' [rational]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ pays some Tax' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ pays some Tax' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ pays some Tax' [lexicographic]: expected true, legacy true
+agree    rc-students                      'EmpStud and Parent |~ not (pays some Tax)' [rational]: expected true, legacy true
+agree    rc-students                      'EmpStud and Parent |~ not (pays some Tax)' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud and Parent |~ not (pays some Tax)' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud and Parent |~ not (pays some Tax)' [lexicographic]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ not (pays some Tax)' [rational]: expected false, legacy false
+agree    rc-students                      'EmpStud |~ not (pays some Tax)' [basicRelevant]: expected false, legacy false
+agree    rc-students                      'EmpStud |~ not (pays some Tax)' [minimalRelevant]: expected false, legacy false
+agree    rc-students                      'EmpStud |~ not (pays some Tax)' [lexicographic]: expected false, legacy false
+agree    rc-students                      'EmpStud |~ not Parent' [rational]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ not Parent' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ not Parent' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud |~ not Parent' [lexicographic]: expected true, legacy true
+agree    rc-students                      'Student |~ not EmpStud' [rational]: expected true, legacy true
+agree    rc-students                      'Student |~ not EmpStud' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'Student |~ not EmpStud' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'Student |~ not EmpStud' [lexicographic]: expected true, legacy true
+agree    rc-students                      'EmpStud SubClassOf Student' [rational]: expected true, legacy true
+agree    rc-students                      'EmpStud SubClassOf Student' [basicRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud SubClassOf Student' [minimalRelevant]: expected true, legacy true
+agree    rc-students                      'EmpStud SubClassOf Student' [lexicographic]: expected true, legacy true
+agree    rc-students                      'EmpStud SubClassOf pays some Tax' [rational]: expected false, legacy false
+agree    rc-students                      'EmpStud SubClassOf pays some Tax' [basicRelevant]: expected false, legacy false
+agree    rc-students                      'EmpStud SubClassOf pays some Tax' [minimalRelevant]: expected false, legacy false
+agree    rc-students                      'EmpStud SubClassOf pays some Tax' [lexicographic]: expected false, legacy false
+agree    relevant-basic-vs-minimal        consistent: expected true, legacy true
+agree    relevant-basic-vs-minimal        ranks: expected [[SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#C> <http://example.org/dip/relevant-basic-vs-minimal#E>), SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#C> <http://example.org/dip/relevant-basic-vs-minimal#A>)], [SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#Y> ObjectComplementOf(<http://example.org/dip/relevant-basic-vs-minimal#A>)), SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#Y> <http://example.org/dip/relevant-basic-vs-minimal#G>)]], legacy [[SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#C> <http://example.org/dip/relevant-basic-vs-minimal#E>), SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#C> <http://example.org/dip/relevant-basic-vs-minimal#A>)], [SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#Y> <http://example.org/dip/relevant-basic-vs-minimal#G>), SubClassOf(<http://example.org/dip/relevant-basic-vs-minimal#Y> ObjectComplementOf(<http://example.org/dip/relevant-basic-vs-minimal#A>))]]
+agree    relevant-basic-vs-minimal        infinite rank: expected [], legacy []
+agree    relevant-basic-vs-minimal        'Z |~ not A' [rational]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ not A' [basicRelevant]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ not A' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Z |~ not A' [lexicographic]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Z |~ E' [rational]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ E' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Z |~ E' [minimalRelevant]: expected true, legacy true
+DISAGREE relevant-basic-vs-minimal        'Z |~ E' [lexicographic]: expected true, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ A' [rational]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ A' [basicRelevant]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ A' [minimalRelevant]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ A' [lexicographic]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Z |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Y |~ not A and G' [rational]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not A and G' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not A and G' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not A and G' [lexicographic]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ E' [rational]: expected false, legacy false
+agree    relevant-basic-vs-minimal        'Y |~ E' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ E' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ E' [lexicographic]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not Z' [rational]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not Z' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not Z' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'Y |~ not Z' [lexicographic]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ not Y' [rational]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ not Y' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ not Y' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ not Y' [lexicographic]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ A and E' [rational]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ A and E' [basicRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ A and E' [minimalRelevant]: expected true, legacy true
+agree    relevant-basic-vs-minimal        'C |~ A and E' [lexicographic]: expected true, legacy true
+agree    relevant-blood-cells             consistent: expected true, legacy true
+agree    relevant-blood-cells             ranks: expected [[SubClassOf(<http://example.org/dip/relevant-blood-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasCM> owl:Thing)), SubClassOf(<http://example.org/dip/relevant-blood-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasN> owl:Thing))], [SubClassOf(<http://example.org/dip/relevant-blood-cells#MRBC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasN> owl:Thing)))]], legacy [[SubClassOf(<http://example.org/dip/relevant-blood-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasCM> owl:Thing)), SubClassOf(<http://example.org/dip/relevant-blood-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasN> owl:Thing))], [SubClassOf(<http://example.org/dip/relevant-blood-cells#MRBC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-blood-cells#hasN> owl:Thing)))]]
+agree    relevant-blood-cells             infinite rank: expected [], legacy []
+agree    relevant-blood-cells             'ARBC |~ hasCM some Thing' [rational]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasCM some Thing' [basicRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasCM some Thing' [minimalRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasCM some Thing' [lexicographic]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ hasCM some Thing' [rational]: expected false, legacy false
+agree    relevant-blood-cells             'MRBC |~ hasCM some Thing' [basicRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ hasCM some Thing' [minimalRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ hasCM some Thing' [lexicographic]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ not (hasN some Thing)' [rational]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ not (hasN some Thing)' [basicRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ not (hasN some Thing)' [minimalRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'MRBC |~ not (hasN some Thing)' [lexicographic]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasN some Thing' [rational]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasN some Thing' [basicRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasN some Thing' [minimalRelevant]: expected true, legacy true
+agree    relevant-blood-cells             'ARBC |~ hasN some Thing' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             consistent: expected true, legacy true
+agree    relevant-fails-cm-rm             ranks: expected [[SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#B> <http://example.org/dip/relevant-fails-cm-rm#W>), SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#B> <http://example.org/dip/relevant-fails-cm-rm#F>)], [SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#P> ObjectIntersectionOf(<http://example.org/dip/relevant-fails-cm-rm#S> ObjectComplementOf(<http://example.org/dip/relevant-fails-cm-rm#F>)))]], legacy [[SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#B> <http://example.org/dip/relevant-fails-cm-rm#W>), SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#B> <http://example.org/dip/relevant-fails-cm-rm#F>)], [SubClassOf(<http://example.org/dip/relevant-fails-cm-rm#P> ObjectIntersectionOf(<http://example.org/dip/relevant-fails-cm-rm#S> ObjectComplementOf(<http://example.org/dip/relevant-fails-cm-rm#F>)))]]
+agree    relevant-fails-cm-rm             infinite rank: expected [], legacy []
+agree    relevant-fails-cm-rm             'P |~ S' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ S' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ S' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ S' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ W' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ W' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ W' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ W' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and S |~ W' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ W' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ W' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ W' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ not U' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ not U' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ not U' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ not U' [lexicographic]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and U |~ W' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and U |~ W' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and U |~ W' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and U |~ W' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ not F' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ not F' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ not F' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ not F' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and S |~ not F' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and S |~ not F' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and S |~ not F' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and S |~ not F' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and U |~ not F' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and U |~ not F' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and U |~ not F' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P and U |~ not F' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ not P' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ not P' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ not P' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ not P' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ W' [rational]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ W' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ W' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-cm-rm             'B |~ W' [lexicographic]: expected true, legacy true
+agree    relevant-fails-cm-rm             'P |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-cm-rm             'P and S |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-fails-or                consistent: expected true, legacy true
+agree    relevant-fails-or                ranks: expected [[SubClassOf(<http://example.org/dip/relevant-fails-or#B> <http://example.org/dip/relevant-fails-or#G>), SubClassOf(<http://example.org/dip/relevant-fails-or#B> <http://example.org/dip/relevant-fails-or#F>)], [SubClassOf(<http://example.org/dip/relevant-fails-or#C1> ObjectComplementOf(<http://example.org/dip/relevant-fails-or#F>)), SubClassOf(<http://example.org/dip/relevant-fails-or#C2> ObjectComplementOf(<http://example.org/dip/relevant-fails-or#G>))]], legacy [[SubClassOf(<http://example.org/dip/relevant-fails-or#B> <http://example.org/dip/relevant-fails-or#G>), SubClassOf(<http://example.org/dip/relevant-fails-or#B> <http://example.org/dip/relevant-fails-or#F>)], [SubClassOf(<http://example.org/dip/relevant-fails-or#C2> ObjectComplementOf(<http://example.org/dip/relevant-fails-or#G>)), SubClassOf(<http://example.org/dip/relevant-fails-or#C1> ObjectComplementOf(<http://example.org/dip/relevant-fails-or#F>))]]
+agree    relevant-fails-or                infinite rank: expected [], legacy []
+agree    relevant-fails-or                'C1 |~ F or G' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C1 |~ F or G' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ F or G' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ F or G' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C2 |~ F or G' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C2 |~ F or G' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C2 |~ F or G' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C2 |~ F or G' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ F or G' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F or G' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F or G' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F or G' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ F' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ F' [lexicographic]: expected false, legacy false
+agree    relevant-fails-or                'C1 |~ G' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C1 |~ G' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ G' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ G' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ not F' [rational]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ not F' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ not F' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 |~ not F' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ not F or not G' [rational]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ not F or not G' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ not F or not G' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ not F or not G' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'B |~ not C1 and not C2' [rational]: expected true, legacy true
+agree    relevant-fails-or                'B |~ not C1 and not C2' [basicRelevant]: expected true, legacy true
+agree    relevant-fails-or                'B |~ not C1 and not C2' [minimalRelevant]: expected true, legacy true
+agree    relevant-fails-or                'B |~ not C1 and not C2' [lexicographic]: expected true, legacy true
+agree    relevant-fails-or                'C1 or C2 |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-fails-or                'C1 or C2 |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-local-justifications    consistent: expected true, legacy true
+agree    relevant-local-justifications    ranks: expected [[SubClassOf(<http://example.org/dip/relevant-local-justifications#B> <http://example.org/dip/relevant-local-justifications#H>), SubClassOf(<http://example.org/dip/relevant-local-justifications#E> <http://example.org/dip/relevant-local-justifications#F>)], [SubClassOf(<http://example.org/dip/relevant-local-justifications#C> ObjectComplementOf(<http://example.org/dip/relevant-local-justifications#H>)), SubClassOf(<http://example.org/dip/relevant-local-justifications#C> ObjectAllValuesFrom(<http://example.org/dip/relevant-local-justifications#r> ObjectComplementOf(<http://example.org/dip/relevant-local-justifications#F>)))]], legacy [[SubClassOf(<http://example.org/dip/relevant-local-justifications#B> <http://example.org/dip/relevant-local-justifications#H>), SubClassOf(<http://example.org/dip/relevant-local-justifications#E> <http://example.org/dip/relevant-local-justifications#F>)], [SubClassOf(<http://example.org/dip/relevant-local-justifications#C> ObjectComplementOf(<http://example.org/dip/relevant-local-justifications#H>)), SubClassOf(<http://example.org/dip/relevant-local-justifications#C> ObjectAllValuesFrom(<http://example.org/dip/relevant-local-justifications#r> ObjectComplementOf(<http://example.org/dip/relevant-local-justifications#F>)))]]
+agree    relevant-local-justifications    infinite rank: expected [], legacy []
+agree    relevant-local-justifications    'C |~ F' [rational]: expected false, legacy false
+DISAGREE relevant-local-justifications    'C |~ F' [basicRelevant]: expected true, legacy false
+DISAGREE relevant-local-justifications    'C |~ F' [minimalRelevant]: expected true, legacy false
+agree    relevant-local-justifications    'C |~ F' [lexicographic]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ not H' [rational]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ not H' [basicRelevant]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ not H' [minimalRelevant]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ not H' [lexicographic]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ r only (not F)' [rational]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ r only (not F)' [basicRelevant]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ r only (not F)' [minimalRelevant]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ r only (not F)' [lexicographic]: expected true, legacy true
+agree    relevant-local-justifications    'C |~ H' [rational]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ H' [basicRelevant]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ H' [minimalRelevant]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ H' [lexicographic]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-local-justifications    'C |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-sickle-cells            consistent: expected true, legacy true
+agree    relevant-sickle-cells            ranks: expected [[SubClassOf(<http://example.org/dip/relevant-sickle-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasCM> owl:Thing)), SubClassOf(<http://example.org/dip/relevant-sickle-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasN> owl:Thing))], [SubClassOf(<http://example.org/dip/relevant-sickle-cells#MRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasS> <http://example.org/dip/relevant-sickle-cells#BC>)), SubClassOf(<http://example.org/dip/relevant-sickle-cells#MRBC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasN> owl:Thing)))], [SubClassOf(<http://example.org/dip/relevant-sickle-cells#MSC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasS> <http://example.org/dip/relevant-sickle-cells#BC>)))]], legacy [[SubClassOf(<http://example.org/dip/relevant-sickle-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasCM> owl:Thing)), SubClassOf(<http://example.org/dip/relevant-sickle-cells#VRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasN> owl:Thing))], [SubClassOf(<http://example.org/dip/relevant-sickle-cells#MRBC> ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasS> <http://example.org/dip/relevant-sickle-cells#BC>)), SubClassOf(<http://example.org/dip/relevant-sickle-cells#MRBC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasN> owl:Thing)))], [SubClassOf(<http://example.org/dip/relevant-sickle-cells#MSC> ObjectComplementOf(ObjectSomeValuesFrom(<http://example.org/dip/relevant-sickle-cells#hasS> <http://example.org/dip/relevant-sickle-cells#BC>)))]]
+agree    relevant-sickle-cells            infinite rank: expected [], legacy []
+agree    relevant-sickle-cells            'MSC |~ not (hasN some Thing)' [rational]: expected false, legacy false
+agree    relevant-sickle-cells            'MSC |~ not (hasN some Thing)' [basicRelevant]: expected false, legacy false
+agree    relevant-sickle-cells            'MSC |~ not (hasN some Thing)' [minimalRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ not (hasN some Thing)' [lexicographic]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ hasCM some Thing' [rational]: expected false, legacy false
+agree    relevant-sickle-cells            'MSC |~ hasCM some Thing' [basicRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ hasCM some Thing' [minimalRelevant]: expected true, legacy true
+DISAGREE relevant-sickle-cells            'MSC |~ hasCM some Thing' [lexicographic]: expected true, legacy false
+agree    relevant-sickle-cells            'MSC |~ not (hasS some BC)' [rational]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ not (hasS some BC)' [basicRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ not (hasS some BC)' [minimalRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MSC |~ not (hasS some BC)' [lexicographic]: expected true, legacy true
+agree    relevant-sickle-cells            'MRBC |~ hasCM some Thing' [rational]: expected false, legacy false
+agree    relevant-sickle-cells            'MRBC |~ hasCM some Thing' [basicRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MRBC |~ hasCM some Thing' [minimalRelevant]: expected true, legacy true
+agree    relevant-sickle-cells            'MRBC |~ hasCM some Thing' [lexicographic]: expected true, legacy true
+agree    relevant-three-ranks             consistent: expected true, legacy true
+agree    relevant-three-ranks             ranks: expected [[SubClassOf(<http://example.org/dip/relevant-three-ranks#C> <http://example.org/dip/relevant-three-ranks#E>), SubClassOf(<http://example.org/dip/relevant-three-ranks#C> <http://example.org/dip/relevant-three-ranks#A>)], [SubClassOf(<http://example.org/dip/relevant-three-ranks#Y> ObjectComplementOf(<http://example.org/dip/relevant-three-ranks#A>)), SubClassOf(<http://example.org/dip/relevant-three-ranks#Y> <http://example.org/dip/relevant-three-ranks#F>)], [SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#K>), SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#G>), SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#A>)]], legacy [[SubClassOf(<http://example.org/dip/relevant-three-ranks#C> <http://example.org/dip/relevant-three-ranks#E>), SubClassOf(<http://example.org/dip/relevant-three-ranks#C> <http://example.org/dip/relevant-three-ranks#A>)], [SubClassOf(<http://example.org/dip/relevant-three-ranks#Y> ObjectComplementOf(<http://example.org/dip/relevant-three-ranks#A>)), SubClassOf(<http://example.org/dip/relevant-three-ranks#Y> <http://example.org/dip/relevant-three-ranks#F>)], [SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#K>), SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#G>), SubClassOf(<http://example.org/dip/relevant-three-ranks#V> <http://example.org/dip/relevant-three-ranks#A>)]]
+agree    relevant-three-ranks             infinite rank: expected [], legacy []
+agree    relevant-three-ranks             'W |~ A' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ A' [basicRelevant]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ A' [minimalRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'W |~ A' [lexicographic]: expected true, legacy true
+agree    relevant-three-ranks             'W |~ E and F and K' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ E and F and K' [basicRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'W |~ E and F and K' [minimalRelevant]: expected true, legacy true
+DISAGREE relevant-three-ranks             'W |~ E and F and K' [lexicographic]: expected true, legacy false
+agree    relevant-three-ranks             'W |~ not A' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ not A' [basicRelevant]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ not A' [minimalRelevant]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ not A' [lexicographic]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ Nothing' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ Nothing' [basicRelevant]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ Nothing' [minimalRelevant]: expected false, legacy false
+agree    relevant-three-ranks             'W |~ Nothing' [lexicographic]: expected false, legacy false
+agree    relevant-three-ranks             'V |~ A and G and K' [rational]: expected true, legacy true
+agree    relevant-three-ranks             'V |~ A and G and K' [basicRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'V |~ A and G and K' [minimalRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'V |~ A and G and K' [lexicographic]: expected true, legacy true
+agree    relevant-three-ranks             'V |~ E and F' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'V |~ E and F' [basicRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'V |~ E and F' [minimalRelevant]: expected true, legacy true
+DISAGREE relevant-three-ranks             'V |~ E and F' [lexicographic]: expected true, legacy false
+agree    relevant-three-ranks             'Y |~ E' [rational]: expected false, legacy false
+agree    relevant-three-ranks             'Y |~ E' [basicRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ E' [minimalRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ E' [lexicographic]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ not V' [rational]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ not V' [basicRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ not V' [minimalRelevant]: expected true, legacy true
+agree    relevant-three-ranks             'Y |~ not V' [lexicographic]: expected true, legacy true
+DISAGREE role-consistency                 consistent: expected true, legacy false
+agree    strict-exception                 consistent: expected true, legacy true
+agree    strict-exception                 ranks: expected [[SubClassOf(<http://example.org/dip/strict-exception#Bird> <http://example.org/dip/strict-exception#Flies>), SubClassOf(<http://example.org/dip/strict-exception#Bird> <http://example.org/dip/strict-exception#HasFeathers>)]], legacy [[SubClassOf(<http://example.org/dip/strict-exception#Bird> <http://example.org/dip/strict-exception#Flies>), SubClassOf(<http://example.org/dip/strict-exception#Bird> <http://example.org/dip/strict-exception#HasFeathers>)]]
+agree    strict-exception                 infinite rank: expected [], legacy []
+agree    strict-exception                 'Penguin |~ HasFeathers' [rational]: expected false, legacy false
+agree    strict-exception                 'Penguin |~ HasFeathers' [basicRelevant]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ HasFeathers' [minimalRelevant]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ HasFeathers' [lexicographic]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ Flies' [rational]: expected false, legacy false
+agree    strict-exception                 'Penguin |~ Flies' [basicRelevant]: expected false, legacy false
+agree    strict-exception                 'Penguin |~ Flies' [minimalRelevant]: expected false, legacy false
+agree    strict-exception                 'Penguin |~ Flies' [lexicographic]: expected false, legacy false
+agree    strict-exception                 'Penguin |~ not Flies' [rational]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ not Flies' [basicRelevant]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ not Flies' [minimalRelevant]: expected true, legacy true
+agree    strict-exception                 'Penguin |~ not Flies' [lexicographic]: expected true, legacy true
+agree    strict-exception                 'Bird |~ not Penguin' [rational]: expected true, legacy true
+agree    strict-exception                 'Bird |~ not Penguin' [basicRelevant]: expected true, legacy true
+agree    strict-exception                 'Bird |~ not Penguin' [minimalRelevant]: expected true, legacy true
+agree    strict-exception                 'Bird |~ not Penguin' [lexicographic]: expected true, legacy true
+agree    totally-exceptional              consistent: expected true, legacy true
+agree    totally-exceptional              ranks: expected [[SubClassOf(<http://example.org/dip/totally-exceptional#Animal> <http://example.org/dip/totally-exceptional#Moves>)]], legacy [[SubClassOf(<http://example.org/dip/totally-exceptional#Animal> <http://example.org/dip/totally-exceptional#Moves>)]]
+agree    totally-exceptional              infinite rank: expected [SubClassOf(<http://example.org/dip/totally-exceptional#Bird> ObjectComplementOf(<http://example.org/dip/totally-exceptional#Flies>)), SubClassOf(<http://example.org/dip/totally-exceptional#Bird> <http://example.org/dip/totally-exceptional#Flies>)], legacy [SubClassOf(<http://example.org/dip/totally-exceptional#Bird> ObjectComplementOf(<http://example.org/dip/totally-exceptional#Flies>)), SubClassOf(<http://example.org/dip/totally-exceptional#Bird> <http://example.org/dip/totally-exceptional#Flies>)]
+agree    totally-exceptional              'Animal |~ Moves' [rational]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ Moves' [basicRelevant]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ Moves' [minimalRelevant]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ Moves' [lexicographic]: expected true, legacy true
+agree    totally-exceptional              'Bird |~ Nothing' [rational]: expected true, legacy true
+agree    totally-exceptional              'Bird |~ Nothing' [basicRelevant]: expected true, legacy true
+agree    totally-exceptional              'Bird |~ Nothing' [minimalRelevant]: expected true, legacy true
+agree    totally-exceptional              'Bird |~ Nothing' [lexicographic]: expected true, legacy true
+agree    totally-exceptional              'Robin |~ Moves' [rational]: expected true, legacy true
+agree    totally-exceptional              'Robin |~ Moves' [basicRelevant]: expected true, legacy true
+agree    totally-exceptional              'Robin |~ Moves' [minimalRelevant]: expected true, legacy true
+agree    totally-exceptional              'Robin |~ Moves' [lexicographic]: expected true, legacy true
+agree    totally-exceptional              'Robin SubClassOf Nothing' [rational]: expected true, legacy true
+agree    totally-exceptional              'Robin SubClassOf Nothing' [basicRelevant]: expected true, legacy true
+agree    totally-exceptional              'Robin SubClassOf Nothing' [minimalRelevant]: expected true, legacy true
+agree    totally-exceptional              'Robin SubClassOf Nothing' [lexicographic]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ not Bird' [rational]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ not Bird' [basicRelevant]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ not Bird' [minimalRelevant]: expected true, legacy true
+agree    totally-exceptional              'Animal |~ not Bird' [lexicographic]: expected true, legacy true
+
+agree 963, disagree 189, error 35

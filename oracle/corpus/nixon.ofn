@@ -1,0 +1,12 @@
+Prefix(:=<http://example.org/dip/nixon#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/nixon>
+Declaration(Class(:Quaker)) Declaration(Class(:Republican)) Declaration(Class(:Pacifist)) Declaration(NamedIndividual(:nixon))
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Quaker :Pacifist)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Republican ObjectComplementOf(:Pacifist))
+ClassAssertion(:Quaker :nixon)
+ClassAssertion(:Republican :nixon)
+)

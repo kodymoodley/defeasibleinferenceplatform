@@ -1,0 +1,10 @@
+Prefix(:=<http://example.org/dip/tbox-inconsistent#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/tbox-inconsistent>
+Declaration(Class(:Bird)) Declaration(Class(:Flies))
+SubClassOf(owl:Thing owl:Nothing)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+)

@@ -1,0 +1,514 @@
+{
+  "ontology" : "rocket-penguins",
+  "reasoner" : "HermiT 1.3.8.413",
+  "dummyAxiomsAdded" : [ "~ SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> owl:Thing)", "~ SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> owl:Thing)" ],
+  "tboxConsistent" : true,
+  "ranking" : {
+    "ranks" : [ [ "~ SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#Flies>)", "~ SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#HasWings>)" ], [ "~ SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#Swims>)", "~ SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>))", "~ SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> owl:Thing)" ], [ "~ SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Flies>)", "~ SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> owl:Thing)" ] ],
+    "infinite" : [ "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#Bird>)", "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Penguin>)" ],
+    "uninstantiableClasses" : [ ]
+  },
+  "preferentiallyConsistent" : true,
+  "queries" : [ {
+    "class" : "<http://example.org/dip/rocket-penguins#Bird>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>" ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>" ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>" ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>" ]
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/rocket-penguins#Flies>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/rocket-penguins#HasWings>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/rocket-penguins#Penguin>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Swims>" ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)))) ObjectUnionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#HasWings>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#HasWings>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#HasWings>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/rocket-penguins#RocketPenguin>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>", "<http://example.org/dip/rocket-penguins#Penguin>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>" ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)))) ObjectUnionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>", "<http://example.org/dip/rocket-penguins#Penguin>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>", "<http://example.org/dip/rocket-penguins#Penguin>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Bird>", "<http://example.org/dip/rocket-penguins#Penguin>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/rocket-penguins#Flies>", "<http://example.org/dip/rocket-penguins#HasWings>", "<http://example.org/dip/rocket-penguins#Swims>" ]
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/rocket-penguins#Swims>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>)) ObjectUnionOf(<http://example.org/dip/rocket-penguins#HasWings> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Flies> ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#RocketPenguin>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/rocket-penguins#Swims> ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/rocket-penguins#Flies>) ObjectComplementOf(<http://example.org/dip/rocket-penguins#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ]
+      }
+    }
+  } ],
+  "entailments" : [ {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#RocketPenguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Bird> <http://example.org/dip/rocket-penguins#Swims>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Flies> <http://example.org/dip/rocket-penguins#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Flies> <http://example.org/dip/rocket-penguins#HasWings>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Flies> <http://example.org/dip/rocket-penguins#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Flies> <http://example.org/dip/rocket-penguins#RocketPenguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Flies> <http://example.org/dip/rocket-penguins#Swims>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#HasWings> <http://example.org/dip/rocket-penguins#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#HasWings> <http://example.org/dip/rocket-penguins#Flies>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#HasWings> <http://example.org/dip/rocket-penguins#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#HasWings> <http://example.org/dip/rocket-penguins#RocketPenguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#HasWings> <http://example.org/dip/rocket-penguins#Swims>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#RocketPenguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Penguin> <http://example.org/dip/rocket-penguins#Swims>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#RocketPenguin> <http://example.org/dip/rocket-penguins#Swims>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Swims> <http://example.org/dip/rocket-penguins#Bird>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Swims> <http://example.org/dip/rocket-penguins#Flies>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Swims> <http://example.org/dip/rocket-penguins#HasWings>)",
+    "rational" : false,
+    "lexicographic" : false,
+    "basicRelevant" : false,
+    "minimalRelevant" : false
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Swims> <http://example.org/dip/rocket-penguins#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/rocket-penguins#Swims> <http://example.org/dip/rocket-penguins#RocketPenguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  } ]
+}

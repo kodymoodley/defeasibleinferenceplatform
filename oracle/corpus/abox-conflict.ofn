@@ -1,0 +1,13 @@
+Prefix(:=<http://example.org/dip/abox-conflict#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/abox-conflict>
+Declaration(Class(:Animal)) Declaration(Class(:Bird)) Declaration(Class(:Flies)) Declaration(Class(:Moves)) Declaration(NamedIndividual(:tweety))
+SubClassOf(:Bird :Animal)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Animal :Moves)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird ObjectComplementOf(:Flies))
+ClassAssertion(:Bird :tweety)
+)

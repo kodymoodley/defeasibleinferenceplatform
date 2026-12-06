@@ -1,0 +1,13 @@
+Prefix(:=<http://example.org/dip/totally-exceptional#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/totally-exceptional>
+Declaration(Class(:Animal)) Declaration(Class(:Bird)) Declaration(Class(:Robin)) Declaration(Class(:Flies)) Declaration(Class(:Moves))
+SubClassOf(:Bird :Animal)
+SubClassOf(:Robin :Bird)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Animal :Moves)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird :Flies)
+SubClassOf(Annotation(dip:defeasible "true"^^xsd:boolean) :Bird ObjectComplementOf(:Flies))
+)

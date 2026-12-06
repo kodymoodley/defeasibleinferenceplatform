@@ -1,0 +1,12 @@
+Prefix(:=<http://example.org/dip/classical-only#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(dip:=<http://cair.za.net/>)
+
+Ontology(<http://example.org/dip/classical-only>
+Declaration(Class(:A)) Declaration(Class(:B)) Declaration(Class(:C)) Declaration(Class(:D)) Declaration(NamedIndividual(:a))
+SubClassOf(:A :B)
+SubClassOf(:B :C)
+SubClassOf(:D ObjectComplementOf(:C))
+ClassAssertion(:A :a)
+)

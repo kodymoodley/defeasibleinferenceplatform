@@ -13,7 +13,20 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 	</properties>
-  	
+
+	<!-- telemetry:2.0.0 (via owlexplanation) declares owlapi-osgidistribution [4.1.3,5.0.0),
+	     which resolves to 4.5.27 whose parent POM is absent from Maven Central.
+	     Pin to the version Protege 5.0.0 ships with. -->
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>net.sourceforge.owlapi</groupId>
+				<artifactId>owlapi-osgidistribution</artifactId>
+				<version>4.2.5</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
 	<dependencies>
         <dependency>
 			<groupId>edu.stanford.protege</groupId>
@@ -33,7 +46,8 @@
 		<dependency>
 			<groupId>net.sourceforge.owlapi</groupId>
 			<artifactId>org.semanticweb.hermit</artifactId>
-			<version>1.3.8.500</version>
+			<!-- 1.3.8.5xx builds target OWLAPI 5; .413 is the OWLAPI 4 build matching Protege 5.0 -->
+			<version>1.3.8.413</version>
 		</dependency>
 		<dependency>
 			<groupId>net.sourceforge.owlapi</groupId>

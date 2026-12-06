@@ -1,0 +1,358 @@
+{
+  "ontology" : "tweety-pingu",
+  "reasoner" : "HermiT 1.3.8.413",
+  "dummyAxiomsAdded" : [ "~ SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> owl:Thing)" ],
+  "tboxConsistent" : true,
+  "ranking" : {
+    "ranks" : [ [ "~ SubClassOf(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#Flies>)", "~ SubClassOf(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#HasWings>)" ], [ "~ SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>))", "~ SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> owl:Thing)" ] ],
+    "infinite" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#Bird>)" ],
+    "uninstantiableClasses" : [ ]
+  },
+  "preferentiallyConsistent" : true,
+  "queries" : [ {
+    "class" : "<http://example.org/dip/tweety-pingu#Bird>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Flies>", "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Flies>", "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Flies>", "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Flies>", "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/tweety-pingu#Flies>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/tweety-pingu#HasWings>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>", "<http://example.org/dip/tweety-pingu#tweety>" ]
+        }
+      }
+    }
+  }, {
+    "class" : "<http://example.org/dip/tweety-pingu#Penguin>",
+    "closures" : {
+      "rational" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Bird>" ],
+        "typicalSuperClasses" : [ ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>" ]
+        }
+      },
+      "lexicographic" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)))) ObjectUnionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>" ]
+        }
+      },
+      "basicRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>" ]
+        }
+      },
+      "minimalRelevant" : {
+        "cCompatibility" : "ObjectIntersectionOf(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>))) ObjectIntersectionOf(ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))))",
+        "strictSuperClasses" : [ "<http://example.org/dip/tweety-pingu#Bird>" ],
+        "typicalSuperClasses" : [ "<http://example.org/dip/tweety-pingu#HasWings>" ],
+        "instances" : {
+          "extensions" : "single",
+          "singleExtension" : [ "ClassAssertion(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#pingu>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#Flies> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#tweety>)", "ClassAssertion(ObjectIntersectionOf(ObjectUnionOf(<http://example.org/dip/tweety-pingu#HasWings> ObjectComplementOf(<http://example.org/dip/tweety-pingu#Bird>)) ObjectUnionOf(owl:Thing ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>)) ObjectUnionOf(ObjectComplementOf(<http://example.org/dip/tweety-pingu#Flies>) ObjectComplementOf(<http://example.org/dip/tweety-pingu#Penguin>))) <http://example.org/dip/tweety-pingu#pingu>)" ],
+          "instances" : [ "<http://example.org/dip/tweety-pingu#pingu>" ]
+        }
+      }
+    }
+  } ],
+  "entailments" : [ {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Bird> <http://example.org/dip/tweety-pingu#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Flies> <http://example.org/dip/tweety-pingu#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Flies> <http://example.org/dip/tweety-pingu#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Flies> <http://example.org/dip/tweety-pingu#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#HasWings> <http://example.org/dip/tweety-pingu#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#HasWings> <http://example.org/dip/tweety-pingu#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#HasWings> <http://example.org/dip/tweety-pingu#Penguin>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#Bird>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#Flies>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  }, {
+    "axiom" : "SubClassOf(<http://example.org/dip/tweety-pingu#Penguin> <http://example.org/dip/tweety-pingu#HasWings>)",
+    "rational" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "lexicographic" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "basicRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    },
+    "minimalRelevant" : {
+      "error" : "java.lang.IndexOutOfBoundsException: Index: -1, Size: 0"
+    }
+  } ]
+}
